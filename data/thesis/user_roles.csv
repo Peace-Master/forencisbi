@@ -1,0 +1,5 @@
+UserName,RoleA,RoleB
+override_user1,PaymentInitiator,PaymentApprover
+override_user2,PaymentInitiator,PaymentApprover
+mjones,PurchaseRequester,PurchaseApprover
+fin_director,PayrollProcessor,PayrollApprover

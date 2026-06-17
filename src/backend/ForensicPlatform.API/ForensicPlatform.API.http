@@ -1,0 +1,6 @@
+@ForensicPlatform.API_HostAddress = http://localhost:5255
+
+GET {{ForensicPlatform.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

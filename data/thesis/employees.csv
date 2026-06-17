@@ -1,0 +1,9 @@
+EmployeeNumber,FirstName,LastName,NationalId,BankAccount,Salary,IsActive,Department
+E-GRZ-001,Tendai,Moyo,63-123456A12,ACC-8834521901,4200,True,Finance
+E-GRZ-002,Rudo,Chikwanha,63-234567B23,ACC-8834521901,4150,True,Finance
+E-GRZ-003,Ghost,Worker,63-999999Z99,ACC-7744112200,3800,False,Public Works
+E-GRZ-004,Farai,Ndlovu,63-345678C34,ACC-5522119988,5100,True,Administration
+E-RUW-005,Chipo,Sibanda,63-456789D45,ACC-6611334455,4800,True,Procurement
+E-RUW-006,Brian,Mutasa,63-567890E56,ACC-7722445566,4950,True,Infrastructure
+E-CTG-007,Patience,Dube,63-678901F67,ACC-8833556677,5025,True,Revenue
+E-NRT-008,Tinashe,Makoni,63-789012G78,ACC-9944667788,4600,True,Operations

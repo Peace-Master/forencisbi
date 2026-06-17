@@ -1,0 +1,98 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: forensic-platform
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: forensic-api
+  namespace: forensic-platform
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: forensic-api
+  template:
+    metadata:
+      labels:
+        app: forensic-api
+    spec:
+      containers:
+        - name: api
+          image: forensic-api:latest
+          ports:
+            - containerPort: 8080
+          env:
+            - name: ConnectionStrings__DefaultConnection
+              valueFrom:
+                secretKeyRef:
+                  name: forensic-secrets
+                  key: database-url
+            - name: Jwt__Secret
+              valueFrom:
+                secretKeyRef:
+                  name: forensic-secrets
+                  key: jwt-secret
+          resources:
+            requests:
+              memory: "256Mi"
+              cpu: "250m"
+            limits:
+              memory: "512Mi"
+              cpu: "500m"
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8080
+            initialDelaySeconds: 30
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8080
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: forensic-api
+  namespace: forensic-platform
+spec:
+  selector:
+    app: forensic-api
+  ports:
+    - port: 80
+      targetPort: 8080
+  type: ClusterIP
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: forensic-analytics
+  namespace: forensic-platform
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: forensic-analytics
+  template:
+    metadata:
+      labels:
+        app: forensic-analytics
+    spec:
+      containers:
+        - name: analytics
+          image: forensic-analytics:latest
+          ports:
+            - containerPort: 8000
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: forensic-analytics
+  namespace: forensic-platform
+spec:
+  selector:
+    app: forensic-analytics
+  ports:
+    - port: 8000
+      targetPort: 8000

@@ -1,0 +1,302 @@
+PaymentNumber,InvoiceNumber,Amount,PaymentDate,VendorName,Council,Department,InitiatedBy,ApprovedBy,Currency
+PAY-00001,INV-BASE-1000,68082.06,2022-11-22,Norton Road Maintenance Services,Chitungwiza Municipality,Procurement,clerk1,manager1,USD
+PAY-00002,INV-BASE-1001,31708.64,2020-03-17,Ruwa Civil Supplies (Pvt) Ltd,Goromonzi RDC,Procurement,clerk2,manager3,USD
+PAY-00003,INV-BASE-1002,32441.78,2020-11-19,Norton Road Maintenance Services,Ruwa Local Board,Procurement,clerk1,manager4,USD
+PAY-00004,INV-BASE-1003,60683.97,2024-03-29,Chitungwiza Bulk Procurement Agency,Ruwa Local Board,Procurement,clerk5,manager1,ZiG
+PAY-00005,INV-BASE-1004,25917.53,2024-04-15,Norton Road Maintenance Services,Norton Town Council,Procurement,clerk2,manager1,ZiG
+PAY-00006,INV-BASE-1005,17124.55,2022-04-05,Goromonzi Rural Supplies,Chitungwiza Municipality,Procurement,clerk1,manager1,USD
+PAY-00007,INV-BASE-1006,81870.67,2024-11-27,Ruwa Civil Supplies (Pvt) Ltd,Goromonzi RDC,Procurement,clerk5,manager2,ZiG
+PAY-00008,INV-BASE-1007,16839.81,2020-02-26,Norton Road Maintenance Services,Norton Town Council,Procurement,clerk1,manager4,USD
+PAY-00009,INV-BASE-1008,21560.68,2020-08-08,Chitungwiza Bulk Procurement Agency,Ruwa Local Board,Procurement,clerk5,manager1,USD
+PAY-00010,INV-BASE-1009,20212.39,2022-11-25,Ruwa Civil Supplies (Pvt) Ltd,Goromonzi RDC,Procurement,clerk3,manager1,USD
+PAY-00011,INV-BASE-1010,18848.72,2020-10-10,Eastview Trading Company,Goromonzi RDC,Procurement,clerk3,manager1,USD
+PAY-00012,INV-BASE-1011,16449.26,2020-04-11,Ruwa Civil Supplies (Pvt) Ltd,Chitungwiza Municipality,Procurement,clerk4,manager1,USD
+PAY-00013,INV-BASE-1012,66276.92,2022-09-06,Chitungwiza Bulk Procurement Agency,Norton Town Council,Procurement,clerk4,manager4,USD
+PAY-00014,INV-BASE-1013,77601.73,2023-08-15,Eastview Trading Company,Ruwa Local Board,Procurement,clerk1,manager4,USD
+PAY-00015,INV-BASE-1014,69316.87,2022-12-05,Norton Road Maintenance Services,Chitungwiza Municipality,Procurement,clerk1,manager3,USD
+PAY-00016,INV-BASE-1015,70310.07,2023-02-24,Ruwa Civil Supplies (Pvt) Ltd,Chitungwiza Municipality,Procurement,clerk2,manager1,USD
+PAY-00017,INV-BASE-1016,31436.63,2022-07-14,Ruwa Civil Supplies (Pvt) Ltd,Chitungwiza Municipality,Procurement,clerk5,manager3,USD
+PAY-00018,INV-BASE-1017,32953.52,2023-08-24,Mashonaland Infrastructure Contractors,Goromonzi RDC,Procurement,clerk3,manager3,USD
+PAY-00019,INV-BASE-1018,44425.17,2022-10-23,Goromonzi Rural Supplies,Goromonzi RDC,Procurement,clerk3,manager2,USD
+PAY-00020,INV-BASE-1019,87002.25,2021-06-14,Chitungwiza Bulk Procurement Agency,Goromonzi RDC,Procurement,clerk5,manager4,USD
+PAY-00021,INV-BASE-1020,79239.26,2022-05-10,Goromonzi Rural Supplies,Chitungwiza Municipality,Procurement,clerk4,manager3,USD
+PAY-00022,INV-BASE-1021,54899.88,2021-07-04,Mashonaland Infrastructure Contractors,Chitungwiza Municipality,Procurement,clerk3,manager1,USD
+PAY-00023,INV-BASE-1022,22419.04,2021-07-11,Ruwa Civil Supplies (Pvt) Ltd,Chitungwiza Municipality,Procurement,clerk4,manager4,USD
+PAY-00024,INV-BASE-1023,85945.36,2020-08-10,Eastview Trading Company,Goromonzi RDC,Procurement,clerk4,manager2,USD
+PAY-00025,INV-BASE-1024,25947.66,2021-12-03,Chitungwiza Bulk Procurement Agency,Ruwa Local Board,Procurement,clerk2,manager3,USD
+PAY-00026,INV-BASE-1025,35181.94,2020-01-11,Eastview Trading Company,Goromonzi RDC,Procurement,clerk4,manager2,USD
+PAY-00027,INV-BASE-1026,64977.68,2022-04-27,Goromonzi Rural Supplies,Norton Town Council,Procurement,clerk5,manager2,USD
+PAY-00028,INV-BASE-1027,50496.04,2024-08-13,Mashonaland Infrastructure Contractors,Goromonzi RDC,Procurement,clerk3,manager1,ZiG
+PAY-00029,INV-BASE-1028,18704.75,2023-03-08,Eastview Trading Company,Norton Town Council,Procurement,clerk2,manager3,USD
+PAY-00030,INV-BASE-1029,56894.90,2023-06-13,Goromonzi Rural Supplies,Chitungwiza Municipality,Procurement,clerk3,manager3,USD
+PAY-00031,INV-BASE-1030,62845.10,2023-03-17,Goromonzi Rural Supplies,Chitungwiza Municipality,Procurement,clerk1,manager4,USD
+PAY-00032,INV-BASE-1031,10597.78,2021-06-06,Chitungwiza Bulk Procurement Agency,Norton Town Council,Procurement,clerk3,manager1,USD
+PAY-00033,INV-BASE-1032,80922.63,2020-10-04,Chitungwiza Bulk Procurement Agency,Goromonzi RDC,Procurement,clerk3,manager4,USD
+PAY-00034,INV-BASE-1033,56329.46,2023-03-16,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,clerk5,manager2,USD
+PAY-00035,INV-BASE-1034,67145.62,2024-02-15,Chitungwiza Bulk Procurement Agency,Ruwa Local Board,Procurement,clerk4,manager4,ZiG
+PAY-00036,INV-BASE-1035,37338.92,2024-05-16,Chitungwiza Bulk Procurement Agency,Ruwa Local Board,Procurement,clerk2,manager2,ZiG
+PAY-00037,INV-BASE-1036,39268.46,2022-03-25,Goromonzi Rural Supplies,Chitungwiza Municipality,Procurement,clerk4,manager3,USD
+PAY-00038,INV-BASE-1037,45816.24,2022-02-15,Goromonzi Rural Supplies,Goromonzi RDC,Procurement,clerk4,manager4,USD
+PAY-00039,INV-BASE-1038,18267.68,2021-06-01,Mashonaland Infrastructure Contractors,Goromonzi RDC,Procurement,clerk2,manager3,USD
+PAY-00040,INV-BASE-1039,31556.66,2022-07-21,Chitungwiza Bulk Procurement Agency,Norton Town Council,Procurement,clerk4,manager3,USD
+PAY-00041,INV-BASE-1040,46018.45,2020-05-14,Mashonaland Infrastructure Contractors,Ruwa Local Board,Procurement,clerk2,manager2,USD
+PAY-00042,INV-BASE-1041,18338.20,2020-05-16,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,clerk1,manager1,USD
+PAY-00043,INV-BASE-1042,52259.41,2023-11-12,Mashonaland Infrastructure Contractors,Chitungwiza Municipality,Procurement,clerk4,manager2,USD
+PAY-00044,INV-BASE-1043,58513.68,2021-03-27,Goromonzi Rural Supplies,Goromonzi RDC,Procurement,clerk1,manager4,USD
+PAY-00045,INV-BASE-1044,87297.04,2024-11-13,Ruwa Civil Supplies (Pvt) Ltd,Goromonzi RDC,Procurement,clerk1,manager1,ZiG
+PAY-00046,INV-BASE-1045,57417.49,2021-03-26,Chitungwiza Bulk Procurement Agency,Norton Town Council,Procurement,clerk5,manager1,USD
+PAY-00047,INV-BASE-1046,32494.52,2021-07-19,Ruwa Civil Supplies (Pvt) Ltd,Norton Town Council,Procurement,clerk1,manager3,USD
+PAY-00048,INV-BASE-1047,59802.86,2020-05-30,Norton Road Maintenance Services,Ruwa Local Board,Procurement,clerk5,manager4,USD
+PAY-00049,INV-BASE-1048,51808.82,2020-04-11,Chitungwiza Bulk Procurement Agency,Norton Town Council,Procurement,clerk1,manager1,USD
+PAY-00050,INV-BASE-1049,27801.82,2021-06-27,Norton Road Maintenance Services,Ruwa Local Board,Procurement,clerk5,manager2,USD
+PAY-00051,INV-BASE-1050,59394.57,2022-02-17,Ruwa Civil Supplies (Pvt) Ltd,Goromonzi RDC,Procurement,clerk1,manager4,USD
+PAY-00052,INV-BASE-1051,74147.62,2020-02-03,Eastview Trading Company,Chitungwiza Municipality,Procurement,clerk4,manager1,USD
+PAY-00053,INV-BASE-1052,43966.48,2020-01-23,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,clerk1,manager3,USD
+PAY-00054,INV-BASE-1053,38012.56,2024-11-19,Ruwa Civil Supplies (Pvt) Ltd,Chitungwiza Municipality,Procurement,clerk4,manager1,ZiG
+PAY-00055,INV-BASE-1054,53053.77,2021-10-18,Ruwa Civil Supplies (Pvt) Ltd,Goromonzi RDC,Procurement,clerk1,manager1,USD
+PAY-00056,INV-BASE-1055,52296.71,2024-09-07,Ruwa Civil Supplies (Pvt) Ltd,Goromonzi RDC,Procurement,clerk5,manager3,ZiG
+PAY-00057,INV-BASE-1056,13440.19,2020-01-12,Chitungwiza Bulk Procurement Agency,Norton Town Council,Procurement,clerk2,manager3,USD
+PAY-00058,INV-BASE-1057,19761.09,2022-12-12,Ruwa Civil Supplies (Pvt) Ltd,Norton Town Council,Procurement,clerk1,manager2,USD
+PAY-00059,INV-BASE-1058,45788.41,2022-06-03,Goromonzi Rural Supplies,Ruwa Local Board,Procurement,clerk1,manager1,USD
+PAY-00060,INV-BASE-1059,85515.70,2022-10-22,Norton Road Maintenance Services,Chitungwiza Municipality,Procurement,clerk4,manager3,USD
+PAY-00061,INV-BASE-1060,14537.03,2023-06-29,Norton Road Maintenance Services,Chitungwiza Municipality,Procurement,clerk2,manager4,USD
+PAY-00062,INV-BASE-1061,64206.55,2020-04-14,Eastview Trading Company,Goromonzi RDC,Procurement,clerk3,manager4,USD
+PAY-00063,INV-BASE-1062,17692.96,2024-11-07,Ruwa Civil Supplies (Pvt) Ltd,Goromonzi RDC,Procurement,clerk5,manager3,ZiG
+PAY-00064,INV-BASE-1063,25789.16,2020-11-11,Goromonzi Rural Supplies,Chitungwiza Municipality,Procurement,clerk2,manager4,USD
+PAY-00065,INV-BASE-1064,42148.33,2022-07-22,Chitungwiza Bulk Procurement Agency,Ruwa Local Board,Procurement,clerk4,manager1,USD
+PAY-00066,INV-BASE-1065,69492.55,2022-09-06,Mashonaland Infrastructure Contractors,Ruwa Local Board,Procurement,clerk5,manager1,USD
+PAY-00067,INV-BASE-1066,38072.42,2024-06-18,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Procurement,clerk4,manager2,ZiG
+PAY-00068,INV-BASE-1067,67755.77,2021-04-08,Norton Road Maintenance Services,Chitungwiza Municipality,Procurement,clerk5,manager2,USD
+PAY-00069,INV-BASE-1068,11887.42,2022-07-02,Chitungwiza Bulk Procurement Agency,Goromonzi RDC,Procurement,clerk3,manager1,USD
+PAY-00070,INV-BASE-1069,57946.32,2020-11-05,Norton Road Maintenance Services,Ruwa Local Board,Procurement,clerk3,manager4,USD
+PAY-00071,INV-BASE-1070,65707.69,2021-06-30,Norton Road Maintenance Services,Goromonzi RDC,Procurement,clerk3,manager4,USD
+PAY-00072,INV-BASE-1071,91913.66,2024-07-04,Norton Road Maintenance Services,Ruwa Local Board,Procurement,clerk4,manager3,ZiG
+PAY-00073,INV-BASE-1072,29766.19,2021-06-26,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Procurement,clerk4,manager4,USD
+PAY-00074,INV-BASE-1073,91141.46,2020-10-13,Eastview Trading Company,Norton Town Council,Procurement,clerk4,manager3,USD
+PAY-00075,INV-BASE-1074,90954.34,2020-04-23,Ruwa Civil Supplies (Pvt) Ltd,Chitungwiza Municipality,Procurement,clerk1,manager3,USD
+PAY-00076,INV-BASE-1075,13497.10,2022-11-02,Goromonzi Rural Supplies,Goromonzi RDC,Procurement,clerk3,manager4,USD
+PAY-00077,INV-BASE-1076,11714.35,2024-10-17,Goromonzi Rural Supplies,Ruwa Local Board,Procurement,clerk1,manager3,ZiG
+PAY-00078,INV-BASE-1077,14010.16,2023-03-22,Mashonaland Infrastructure Contractors,Norton Town Council,Procurement,clerk5,manager2,USD
+PAY-00079,INV-BASE-1078,18771.63,2023-08-31,Norton Road Maintenance Services,Ruwa Local Board,Procurement,clerk1,manager4,USD
+PAY-00080,INV-BASE-1079,46631.24,2021-06-17,Mashonaland Infrastructure Contractors,Norton Town Council,Procurement,clerk1,manager3,USD
+PAY-00081,INV-BASE-1080,18720.35,2024-09-06,Ruwa Civil Supplies (Pvt) Ltd,Chitungwiza Municipality,Procurement,clerk3,manager3,ZiG
+PAY-00082,INV-BASE-1081,38740.13,2021-05-14,Ruwa Civil Supplies (Pvt) Ltd,Goromonzi RDC,Procurement,clerk5,manager1,USD
+PAY-00083,INV-BASE-1082,30285.69,2020-10-20,Eastview Trading Company,Norton Town Council,Procurement,clerk5,manager4,USD
+PAY-00084,INV-BASE-1083,81146.67,2021-06-25,Chitungwiza Bulk Procurement Agency,Ruwa Local Board,Procurement,clerk3,manager1,USD
+PAY-00085,INV-BASE-1084,10799.03,2022-02-18,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,clerk2,manager3,USD
+PAY-00086,INV-BASE-1085,60773.73,2021-01-21,Mashonaland Infrastructure Contractors,Goromonzi RDC,Procurement,clerk3,manager1,USD
+PAY-00087,INV-BASE-1086,24496.96,2022-02-16,Goromonzi Rural Supplies,Chitungwiza Municipality,Procurement,clerk5,manager3,USD
+PAY-00088,INV-BASE-1087,16827.86,2024-12-24,Norton Road Maintenance Services,Goromonzi RDC,Procurement,clerk4,manager3,ZiG
+PAY-00089,INV-BASE-1088,23427.81,2024-01-13,Mashonaland Infrastructure Contractors,Ruwa Local Board,Procurement,clerk5,manager4,ZiG
+PAY-00090,INV-BASE-1089,67239.87,2021-12-28,Goromonzi Rural Supplies,Goromonzi RDC,Procurement,clerk3,manager4,USD
+PAY-00091,INV-BASE-1090,59625.70,2024-07-05,Eastview Trading Company,Goromonzi RDC,Procurement,clerk3,manager1,ZiG
+PAY-00092,INV-BASE-1091,29110.96,2023-09-05,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Procurement,clerk4,manager1,USD
+PAY-00093,INV-BASE-1092,49363.12,2021-11-18,Chitungwiza Bulk Procurement Agency,Norton Town Council,Procurement,clerk4,manager4,USD
+PAY-00094,INV-BASE-1093,33128.35,2020-02-22,Ruwa Civil Supplies (Pvt) Ltd,Goromonzi RDC,Procurement,clerk1,manager2,USD
+PAY-00095,INV-BASE-1094,18867.78,2023-07-15,Norton Road Maintenance Services,Chitungwiza Municipality,Procurement,clerk1,manager2,USD
+PAY-00096,INV-BASE-1095,15015.55,2022-12-04,Eastview Trading Company,Ruwa Local Board,Procurement,clerk4,manager2,USD
+PAY-00097,INV-BASE-1096,14976.54,2023-10-26,Norton Road Maintenance Services,Norton Town Council,Procurement,clerk3,manager2,USD
+PAY-00098,INV-BASE-1097,92336.55,2023-05-14,Norton Road Maintenance Services,Norton Town Council,Procurement,clerk4,manager4,USD
+PAY-00099,INV-BASE-1098,16772.77,2023-06-05,Goromonzi Rural Supplies,Chitungwiza Municipality,Procurement,clerk2,manager2,USD
+PAY-00100,INV-BASE-1099,48347.54,2022-08-20,Eastview Trading Company,Chitungwiza Municipality,Procurement,clerk5,manager3,USD
+PAY-00101,INV-BASE-1100,18264.39,2020-09-30,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Procurement,clerk3,manager1,USD
+PAY-00102,INV-BASE-1101,10717.16,2022-03-23,Goromonzi Rural Supplies,Goromonzi RDC,Procurement,clerk3,manager3,USD
+PAY-00103,INV-BASE-1102,47585.63,2022-11-22,Ruwa Civil Supplies (Pvt) Ltd,Goromonzi RDC,Procurement,clerk4,manager1,USD
+PAY-00104,INV-BASE-1103,43279.21,2021-10-21,Mashonaland Infrastructure Contractors,Chitungwiza Municipality,Procurement,clerk1,manager3,USD
+PAY-00105,INV-BASE-1104,59588.93,2020-06-02,Goromonzi Rural Supplies,Chitungwiza Municipality,Procurement,clerk1,manager3,USD
+PAY-00106,INV-BASE-1105,12305.54,2022-10-09,Eastview Trading Company,Goromonzi RDC,Procurement,clerk2,manager4,USD
+PAY-00107,INV-BASE-1106,15141.47,2023-09-24,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,clerk4,manager4,USD
+PAY-00108,INV-BASE-1107,75694.79,2023-04-12,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,clerk5,manager1,USD
+PAY-00109,INV-BASE-1108,12057.68,2024-02-28,Eastview Trading Company,Goromonzi RDC,Procurement,clerk3,manager2,ZiG
+PAY-00110,INV-BASE-1109,37035.50,2021-09-27,Eastview Trading Company,Norton Town Council,Procurement,clerk5,manager4,USD
+PAY-00111,INV-BASE-1110,32433.77,2024-06-18,Chitungwiza Bulk Procurement Agency,Ruwa Local Board,Procurement,clerk5,manager3,ZiG
+PAY-00112,INV-BASE-1111,42980.12,2021-09-29,Eastview Trading Company,Goromonzi RDC,Procurement,clerk3,manager3,USD
+PAY-00113,INV-BASE-1112,40792.52,2024-04-13,Chitungwiza Bulk Procurement Agency,Ruwa Local Board,Procurement,clerk1,manager1,ZiG
+PAY-00114,INV-BASE-1113,44823.30,2021-10-13,Ruwa Civil Supplies (Pvt) Ltd,Goromonzi RDC,Procurement,clerk4,manager3,USD
+PAY-00115,INV-BASE-1114,47592.57,2022-08-13,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,clerk5,manager4,USD
+PAY-00116,INV-BASE-1115,26804.20,2023-04-11,Chitungwiza Bulk Procurement Agency,Goromonzi RDC,Procurement,clerk2,manager3,USD
+PAY-00117,INV-BASE-1116,37663.09,2020-02-17,Mashonaland Infrastructure Contractors,Norton Town Council,Procurement,clerk2,manager4,USD
+PAY-00118,INV-BASE-1117,32322.12,2024-04-11,Chitungwiza Bulk Procurement Agency,Goromonzi RDC,Procurement,clerk1,manager2,ZiG
+PAY-00119,INV-BASE-1118,10298.66,2021-08-05,Goromonzi Rural Supplies,Goromonzi RDC,Procurement,clerk3,manager2,USD
+PAY-00120,INV-BASE-1119,18430.75,2020-12-25,Eastview Trading Company,Norton Town Council,Procurement,clerk2,manager4,USD
+PAY-00121,INV-SPLIT10-200,9843.00,2021-02-04,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00122,INV-SPLIT10-201,9858.00,2021-02-11,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00123,INV-SPLIT10-202,9879.00,2021-02-18,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00124,INV-SPLIT10-203,9871.00,2021-02-25,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00125,INV-SPLIT10-204,9810.00,2021-03-04,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00126,INV-SPLIT10-205,9973.00,2021-03-11,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00127,INV-SPLIT10-206,9923.00,2021-03-18,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00128,INV-SPLIT10-207,9789.00,2021-03-25,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00129,INV-SPLIT10-208,9863.00,2021-04-01,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00130,INV-SPLIT10-209,9836.00,2021-04-08,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00131,INV-SPLIT10-210,9793.00,2021-04-15,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00132,INV-SPLIT10-211,9793.00,2021-04-22,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00133,INV-SPLIT10-212,9860.00,2021-04-29,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00134,INV-SPLIT10-213,9882.00,2021-05-06,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00135,INV-SPLIT10-214,9955.00,2021-05-13,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00136,INV-SPLIT10-215,9822.00,2021-05-20,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00137,INV-SPLIT10-216,9806.00,2021-05-27,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00138,INV-SPLIT10-217,9816.00,2021-06-03,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00139,INV-SPLIT10-218,9758.00,2021-06-10,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00140,INV-SPLIT10-219,9862.00,2021-06-17,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00141,INV-SPLIT10-220,9887.00,2021-06-24,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00142,INV-SPLIT10-221,9821.00,2021-07-01,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00143,INV-SPLIT10-222,9811.00,2021-07-08,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00144,INV-SPLIT10-223,9947.00,2021-07-15,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Procurement,proc_clerk1,fin_director,USD
+PAY-00145,INV-SPLIT50-300,49982.00,2021-08-23,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00146,INV-SPLIT50-301,49753.00,2021-09-01,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00147,INV-SPLIT50-302,49830.00,2021-09-10,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00148,INV-SPLIT50-303,49923.00,2021-09-19,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00149,INV-SPLIT50-304,49866.00,2021-09-28,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00150,INV-SPLIT50-305,49803.00,2021-10-07,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00151,INV-SPLIT50-306,49773.00,2021-10-16,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00152,INV-SPLIT50-307,49844.00,2021-10-25,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00153,INV-SPLIT50-308,49909.00,2021-11-03,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00154,INV-SPLIT50-309,49850.00,2021-11-12,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00155,INV-SPLIT50-310,49929.00,2021-11-21,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00156,INV-SPLIT50-311,49955.00,2021-11-30,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00157,INV-SPLIT50-312,49985.00,2021-12-09,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00158,INV-SPLIT50-313,49909.00,2021-12-18,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00159,INV-SPLIT50-314,49810.00,2021-12-27,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00160,INV-SPLIT50-315,49970.00,2022-01-05,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00161,INV-SPLIT50-316,49825.00,2022-01-14,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00162,INV-SPLIT50-317,49920.00,2022-01-23,Mashonaland Infrastructure Contractors,Ruwa Local Board,Infrastructure,proc_clerk2,fin_director,USD
+PAY-00163,INV-DUP-400,12500.00,2022-06-19,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00164,INV-DUP-400,12500.00,2022-06-24,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00165,INV-DUP-401,12637.50,2022-06-20,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00166,INV-DUP-401,12637.50,2022-06-25,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00167,INV-DUP-402,12775.00,2022-06-21,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00168,INV-DUP-402,12775.00,2022-06-26,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00169,INV-DUP-403,12912.50,2022-06-22,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00170,INV-DUP-403,12912.50,2022-06-27,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00171,INV-DUP-404,13050.00,2022-06-23,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00172,INV-DUP-404,13050.00,2022-06-28,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00173,INV-DUP-405,13187.50,2022-06-24,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00174,INV-DUP-405,13187.50,2022-06-29,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00175,INV-DUP-406,13325.00,2022-06-25,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00176,INV-DUP-406,13325.00,2022-06-30,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00177,INV-DUP-407,13462.50,2022-06-26,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00178,INV-DUP-407,13462.50,2022-07-01,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00179,INV-DUP-408,13600.00,2022-06-27,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00180,INV-DUP-408,13600.00,2022-07-02,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00181,INV-DUP-409,13737.50,2022-06-28,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00182,INV-DUP-409,13737.50,2022-07-03,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00183,INV-DUP-410,13875.00,2022-06-29,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00184,INV-DUP-410,13875.00,2022-07-04,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00185,INV-DUP-411,14012.50,2022-06-30,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00186,INV-DUP-411,14012.50,2022-07-05,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00187,INV-DUP-412,14150.00,2022-07-01,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00188,INV-DUP-412,14150.00,2022-07-06,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00189,INV-DUP-413,14287.50,2022-07-02,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00190,INV-DUP-413,14287.50,2022-07-07,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00191,INV-DUP-414,14425.00,2022-07-03,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00192,INV-DUP-414,14425.00,2022-07-08,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00193,INV-DUP-415,14562.50,2022-07-04,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00194,INV-DUP-415,14562.50,2022-07-09,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00195,INV-DUP-416,14700.00,2022-07-05,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00196,INV-DUP-416,14700.00,2022-07-10,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00197,INV-DUP-417,14837.50,2022-07-06,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00198,INV-DUP-417,14837.50,2022-07-11,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00199,INV-DUP-418,14975.00,2022-07-07,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00200,INV-DUP-418,14975.00,2022-07-12,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00201,INV-DUP-419,15112.50,2022-07-08,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00202,INV-DUP-419,15112.50,2022-07-13,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00203,INV-DUP-420,15250.00,2022-07-09,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00204,INV-DUP-420,15250.00,2022-07-14,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00205,INV-DUP-421,15387.50,2022-07-10,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00206,INV-DUP-421,15387.50,2022-07-15,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00207,INV-DUP-422,15525.00,2022-07-11,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00208,INV-DUP-422,15525.00,2022-07-16,Chitungwiza Bulk Procurement Agency,Chitungwiza Municipality,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00209,INV-DUP-423,15662.50,2022-07-12,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00210,INV-DUP-423,15662.50,2022-07-17,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00211,INV-DUP-424,15800.00,2022-07-13,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00212,INV-DUP-424,15800.00,2022-07-18,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00213,INV-DUP-425,15937.50,2022-07-14,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00214,INV-DUP-425,15937.50,2022-07-19,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00215,INV-DUP-426,16075.00,2022-07-15,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00216,INV-DUP-426,16075.00,2022-07-20,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00217,INV-DUP-427,16212.50,2022-07-16,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00218,INV-DUP-427,16212.50,2022-07-21,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00219,INV-DUP-428,16350.00,2022-07-17,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00220,INV-DUP-428,16350.00,2022-07-22,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00221,INV-DUP-429,16487.50,2022-07-18,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00222,INV-DUP-429,16487.50,2022-07-23,Eastview Trading Company,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00223,INV-DUP-430,16625.00,2022-07-19,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00224,INV-DUP-430,16625.00,2022-07-24,Norton Road Maintenance Services,Norton Town Council,Finance,pay_clerk3,audit_mgr1,USD
+PAY-00225,INV-SOD-500,8200.00,2023-01-05,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user1,override_user1,USD
+PAY-00226,INV-SOD-501,8295.30,2023-01-08,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user2,override_user2,USD
+PAY-00227,INV-SOD-502,8390.60,2023-01-11,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user3,override_user3,USD
+PAY-00228,INV-SOD-503,8485.90,2023-01-14,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user4,override_user4,USD
+PAY-00229,INV-SOD-504,8581.20,2023-01-17,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user5,override_user5,USD
+PAY-00230,INV-SOD-505,8676.50,2023-01-20,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user6,override_user6,USD
+PAY-00231,INV-SOD-506,8771.80,2023-01-23,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user1,override_user1,USD
+PAY-00232,INV-SOD-507,8867.10,2023-01-26,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user2,override_user2,USD
+PAY-00233,INV-SOD-508,8962.40,2023-01-29,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user3,override_user3,USD
+PAY-00234,INV-SOD-509,9057.70,2023-02-01,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user4,override_user4,USD
+PAY-00235,INV-SOD-510,9153.00,2023-02-04,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user5,override_user5,USD
+PAY-00236,INV-SOD-511,9248.30,2023-02-07,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user6,override_user6,USD
+PAY-00237,INV-SOD-512,9343.60,2023-02-10,Goromonzi Rural Supplies,Ruwa Local Board,Expenditure,override_user1,override_user1,USD
+PAY-00238,INV-SOD-513,9438.90,2023-02-13,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user2,override_user2,USD
+PAY-00239,INV-SOD-514,9534.20,2023-02-16,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user3,override_user3,USD
+PAY-00240,INV-SOD-515,9629.50,2023-02-19,Goromonzi Rural Supplies,Ruwa Local Board,Expenditure,override_user4,override_user4,USD
+PAY-00241,INV-SOD-516,9724.80,2023-02-22,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user5,override_user5,USD
+PAY-00242,INV-SOD-517,9820.10,2023-02-25,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user6,override_user6,USD
+PAY-00243,INV-SOD-518,9915.40,2023-02-28,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user1,override_user1,USD
+PAY-00244,INV-SOD-519,10010.70,2023-03-03,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user2,override_user2,USD
+PAY-00245,INV-SOD-520,10106.00,2023-03-06,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user3,override_user3,USD
+PAY-00246,INV-SOD-521,10201.30,2023-03-09,Goromonzi Rural Supplies,Ruwa Local Board,Expenditure,override_user4,override_user4,USD
+PAY-00247,INV-SOD-522,10296.60,2023-03-12,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user5,override_user5,USD
+PAY-00248,INV-SOD-523,10391.90,2023-03-15,Goromonzi Rural Supplies,Ruwa Local Board,Expenditure,override_user6,override_user6,USD
+PAY-00249,INV-SOD-524,10487.20,2023-03-18,Goromonzi Rural Supplies,Ruwa Local Board,Expenditure,override_user1,override_user1,USD
+PAY-00250,INV-SOD-525,10582.50,2023-03-21,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user2,override_user2,USD
+PAY-00251,INV-SOD-526,10677.80,2023-03-24,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user3,override_user3,USD
+PAY-00252,INV-SOD-527,10773.10,2023-03-27,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user4,override_user4,USD
+PAY-00253,INV-SOD-528,10868.40,2023-03-30,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user5,override_user5,USD
+PAY-00254,INV-SOD-529,10963.70,2023-04-02,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user6,override_user6,USD
+PAY-00255,INV-SOD-530,11059.00,2023-04-05,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user1,override_user1,USD
+PAY-00256,INV-SOD-531,11154.30,2023-04-08,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user2,override_user2,USD
+PAY-00257,INV-SOD-532,11249.60,2023-04-11,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user3,override_user3,USD
+PAY-00258,INV-SOD-533,11344.90,2023-04-14,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user4,override_user4,USD
+PAY-00259,INV-SOD-534,11440.20,2023-04-17,Goromonzi Rural Supplies,Ruwa Local Board,Expenditure,override_user5,override_user5,USD
+PAY-00260,INV-SOD-535,11535.50,2023-04-20,Goromonzi Rural Supplies,Ruwa Local Board,Expenditure,override_user6,override_user6,USD
+PAY-00261,INV-SOD-536,11630.80,2023-04-23,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user1,override_user1,USD
+PAY-00262,INV-SOD-537,11726.10,2023-04-26,Goromonzi Rural Supplies,Ruwa Local Board,Expenditure,override_user2,override_user2,USD
+PAY-00263,INV-SOD-538,11821.40,2023-04-29,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user3,override_user3,USD
+PAY-00264,INV-SOD-539,11916.70,2023-05-02,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user4,override_user4,USD
+PAY-00265,INV-SOD-540,12012.00,2023-05-05,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user5,override_user5,USD
+PAY-00266,INV-SOD-541,12107.30,2023-05-08,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user6,override_user6,USD
+PAY-00267,INV-SOD-542,12202.60,2023-05-11,Goromonzi Rural Supplies,Ruwa Local Board,Expenditure,override_user1,override_user1,USD
+PAY-00268,INV-SOD-543,12297.90,2023-05-14,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user2,override_user2,USD
+PAY-00269,INV-SOD-544,12393.20,2023-05-17,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user3,override_user3,USD
+PAY-00270,INV-SOD-545,12488.50,2023-05-20,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user4,override_user4,USD
+PAY-00271,INV-SOD-546,12583.80,2023-05-23,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user5,override_user5,USD
+PAY-00272,INV-SOD-547,12679.10,2023-05-26,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user6,override_user6,USD
+PAY-00273,INV-SOD-548,12774.40,2023-05-29,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user1,override_user1,USD
+PAY-00274,INV-SOD-549,12869.70,2023-06-01,Goromonzi Rural Supplies,Ruwa Local Board,Expenditure,override_user2,override_user2,USD
+PAY-00275,INV-SOD-550,12965.00,2023-06-04,Goromonzi Rural Supplies,Ruwa Local Board,Expenditure,override_user3,override_user3,USD
+PAY-00276,INV-SOD-551,13060.30,2023-06-07,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user4,override_user4,USD
+PAY-00277,INV-SOD-552,13155.60,2023-06-10,Goromonzi Rural Supplies,Ruwa Local Board,Expenditure,override_user5,override_user5,USD
+PAY-00278,INV-SOD-553,13250.90,2023-06-13,Mashonaland Infrastructure Contractors,Ruwa Local Board,Expenditure,override_user6,override_user6,USD
+PAY-00279,INV-SOD-554,13346.20,2023-06-16,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user1,override_user1,USD
+PAY-00280,INV-SOD-555,13441.50,2023-06-19,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user2,override_user2,USD
+PAY-00281,INV-SOD-556,13536.80,2023-06-22,Goromonzi Rural Supplies,Ruwa Local Board,Expenditure,override_user3,override_user3,USD
+PAY-00282,INV-SOD-557,13632.10,2023-06-25,Ruwa Civil Supplies (Pvt) Ltd,Ruwa Local Board,Expenditure,override_user4,override_user4,USD
+PAY-00283,INV-SUSP-600,41000.00,2023-07-24,Suspended Vendor - QuickBuild Ltd,Ruwa Local Board,Procurement,proc_clerk4,fin_director,USD
+PAY-00284,INV-SUSP-601,43500.00,2023-07-26,Suspended Vendor - Apex Consultancy,Ruwa Local Board,Procurement,proc_clerk4,fin_director,USD
+PAY-00285,INV-SUSP-602,46000.00,2023-07-28,Suspended Vendor - Delta Stationery,Ruwa Local Board,Procurement,proc_clerk4,fin_director,USD
+PAY-00286,INV-SUSP-603,48500.00,2023-07-30,Suspended Vendor - Prime Logistics,Ruwa Local Board,Procurement,proc_clerk4,fin_director,USD
+PAY-00287,INV-SUSP-604,51000.00,2023-08-01,Suspended Vendor - Urban Fleet Hire,Ruwa Local Board,Procurement,proc_clerk4,fin_director,USD
+PAY-00288,INV-SUSP-605,53500.00,2023-08-03,Suspended Vendor - Sunrise Catering,Ruwa Local Board,Procurement,proc_clerk4,fin_director,USD
+PAY-00289,INV-SUSP-606,56000.00,2023-08-05,Suspended Vendor - Metro Electricals,Ruwa Local Board,Procurement,proc_clerk4,fin_director,USD
+PAY-00290,INV-QEND-700,28500.00,2024-02-09,Eastview Trading Company,Ruwa Local Board,Capital Projects,quarter_clerk,fin_director,ZiG
+PAY-00291,INV-QEND-701,31200.00,2024-03-10,Eastview Trading Company,Ruwa Local Board,Capital Projects,quarter_clerk,fin_director,ZiG
+PAY-00292,INV-QEND-702,29800.00,2024-04-09,Eastview Trading Company,Ruwa Local Board,Capital Projects,quarter_clerk,fin_director,ZiG
+PAY-00293,INV-QEND-703,27600.00,2024-05-09,Eastview Trading Company,Ruwa Local Board,Capital Projects,quarter_clerk,fin_director,ZiG
+PAY-00294,INV-QEND-704,30100.00,2024-06-08,Eastview Trading Company,Ruwa Local Board,Capital Projects,quarter_clerk,fin_director,ZiG
+PAY-00295,INV-QEND-705,28900.00,2024-07-08,Eastview Trading Company,Ruwa Local Board,Capital Projects,quarter_clerk,fin_director,ZiG
+PAY-00296,INV-QEND-706,31500.00,2024-08-07,Eastview Trading Company,Ruwa Local Board,Capital Projects,quarter_clerk,fin_director,ZiG
+PAY-00297,INV-QEND-707,29200.00,2024-09-06,Eastview Trading Company,Ruwa Local Board,Capital Projects,quarter_clerk,fin_director,ZiG
+PAY-00298,INV-QEND-708,30800.00,2024-10-06,Eastview Trading Company,Ruwa Local Board,Capital Projects,quarter_clerk,fin_director,ZiG
+PAY-00299,INV-QEND-709,28100.00,2024-11-05,Eastview Trading Company,Ruwa Local Board,Capital Projects,quarter_clerk,fin_director,ZiG
+PAY-00300,INV-QEND-710,29900.00,2024-12-05,Eastview Trading Company,Ruwa Local Board,Capital Projects,quarter_clerk,fin_director,ZiG
+PAY-00301,INV-QEND-711,29400.00,2025-01-04,Eastview Trading Company,Ruwa Local Board,Capital Projects,quarter_clerk,fin_director,ZiG

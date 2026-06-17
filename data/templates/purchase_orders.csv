@@ -1,0 +1,2 @@
+OrderNumber,VendorCode,Amount,OrderDate,Department,Status,RequestedBy,ApprovedBy
+PO-EXAMPLE-001,VEND-001,9500.00,2025-06-02,Procurement,Approved,clerk1,manager1

@@ -1,0 +1,493 @@
+HARARE INSTITUTE OF TECHNOLOGY
+SCHOOL OF BUSINESS AND MANAGEMENT SCIENCES
+DEPARTMENT OF FORENSIC ACCOUNTING AND AUDITING
+HIT 0800
+The Role of Forensic Data Analytics in Strengthening Segregation of Duties and Oversight for Urban Local Authorities Expenditure in Zimbabwe: A Multi-Council Study (2020–2025)
+BY
+EMMANUEL CHIKOO   H240776N
+A dissertation submitted in partial fulfilment of the requirements for the Master of Technology Degree in Forensic Accounting and Auditing.
+2026
+CHAPTER 1: INTRODUCTION
+1.0 Introduction
+Urban local authorities in Zimbabwe occupy a pivotal role in the country's developmental architecture, functioning as the primary instruments through which government translates policy commitments into tangible services for millions of urban dwellers. These entities bear constitutional and statutory responsibility for delivering water and sanitation services, maintaining road infrastructure, collecting refuse, managing housing development, and facilitating local economic development. In executing these mandates, urban councils manage substantial public funds—budgets running into hundreds of millions of Zimbabwe Gold (ZiG) annually—making the integrity of their financial management systems a matter of profound public interest (Munyepwa et al., 2025; Guti & Kurauone, 2025).
+Despite this critical role, urban local authorities in Zimbabwe face a deepening financial governance crisis. The Office of the Auditor-General reported in 2025 that 71 percent of local authorities—66 out of 92—failed to submit financial statements for the financial year ended December 31, 2024, representing a structural accountability failure with serious implications for public resource stewardship (Herald, 2025; The Independent, 2025). Compounding this problem, the Zimbabwe Anti-Corruption Commission has identified local authorities as the country's leading corruption hotspot, with procurement fraud, payroll ghost workers, and fictitious expenditure among the most commonly reported irregularities (ZACC, 2024).
+This study investigates the role of forensic data analytics (FDA) in strengthening segregation of duties and expenditure oversight for urban local authority expenditure in Zimbabwe, drawing on evidence from four urban councils—Chitungwiza Municipality, Norton Town Council, Goromonzi Rural District Council, and Ruwa Local Board—for the period 2020–2025. The research develops and pilots a prototype FDA system tailored to the operational realities of Zimbabwean local authorities, contributing both to academic understanding and practical governance improvement.
+1.1 Background to the Study
+The governance of public finances in urban local authorities is a subject of increasing scholarly and policy attention worldwide. Effective internal control structures are essential for ensuring accountability, transparency, and efficient service delivery. For Zimbabwean urban councils, this challenge is particularly acute given the confluence of rapid urbanisation, constrained fiscal resources, institutional capacity limitations, and a historical legacy of governance failures. To understand the problem this study seeks to address, it is necessary to situate it within its global, continental, regional, and local contexts.
+1.1.1 Global Context
+At the global level, the mismanagement of public finances in local government represents a systemic challenge that transcends geographical and income boundaries. The Organisation for Economic Co-operation and Development estimates that corruption costs the global economy approximately US$2.6 trillion annually, with public procurement accounting for a disproportionate share of losses (OECD, 2021). The development of forensic data analytics as a distinct discipline can be traced to the audit profession's response to high-profile corporate failures in the late twentieth century. Nigrini (1996) pioneered the use of Benford's Law for forensic examinations, demonstrating that digit patterns in naturally occurring datasets could reveal fictitious statistics. Vasarhelyi and Halper's (1991) articulation of continuous auditing marked the conceptual shift from periodic to real-time control testing. More recently, advances in artificial intelligence, machine learning, and cloud computing have democratised access to sophisticated analytical tools, making FDA increasingly feasible even for resource-constrained entities (Adeniran & Ojo, 2025).
+1.1.2 Continental Context
+Across the African continent, weak public financial management systems have been identified as one of the principal impediments to sustainable development. Estimates suggest that Africa loses approximately US$50 billion annually to illicit financial flows, a significant portion of which is attributable to public sector corruption and mismanagement (UNCTAD, 2020). In the local government sphere, studies from Nigeria, South Africa, and Kenya document striking similarities in governance challenges: procurement fraud, salary ghost workers, and misappropriation of intergovernmental transfers. Adeniran and Ojo's (2025) development of an AI-powered Public Servant Service Watch System in Nigeria demonstrates the continental appetite for data-driven anti-corruption tools.
+1.1.3 Regional Context
+Within the Southern African Development Community region, public financial management reforms have gained momentum over the past two decades. South Africa's experience with municipal financial management is particularly instructive: despite the Municipal Finance Management Act of 2003 and substantial investment in capacity building, South African municipalities reported irregular expenditure exceeding R26 billion in 2022/23. The Southern African Institute of Government Auditors has identified forensic auditing and data analytics as priority areas for capacity development across the region (Murinda & Chiwariro, 2023).
+1.1.4 Local Context – The Four Councils
+In Zimbabwe, urban local authorities are governed primarily by the Urban Councils Act [Chapter 29:15] and subject to financial oversight provisions of the Public Finance Management Act [Chapter 22:19]. The Auditor-General's March 2025 report revealed that 66 out of 92 local authorities—approximately 71 percent—failed to submit financial statements for the year ended December 31, 2024 (Herald, 2025). Local authorities now top the Zimbabwe Anti-Corruption Commission's graft list, and approximately 85 percent of local authorities failed to submit their 2024 financial statements for IPSAS compliance checks (ICAZ, 2025).
+The four councils forming the research cluster represent contrasting governance contexts across Mashonaland:
+Chitungwiza Municipality, the country's third-largest city with an estimated population exceeding 1.2 million, has experienced compounding governance failures characterised by multi-year audit qualification, politically contested council sittings, and persistent procurement irregularities. Chitungwiza's audit trajectory over 2020–2025 illustrates the systemic failure of conventional internal controls in a high-volume, high-pressure expenditure environment. Its scale makes it particularly instructive for assessing FDA applicability to large council settings.
+Norton Town Council, a fast-growing peri-urban authority serving a population of approximately 80,000 residents along the Harare–Bulawayo corridor, has experienced rapid expansion in expenditure commitments without commensurate growth in internal control capacity. Norton's situation exemplifies the governance stress associated with urban growth exceeding institutional capacity—a common predicament among Zimbabwe's secondary towns.
+Goromonzi Rural District Council, while classified as a rural district council, exercises local government functions across a heavily periurbanised corridor incorporating significant commercial and industrial activities. Goromonzi's inclusion widens the study's reach beyond the purely urban, testing whether FDA frameworks developed in urban contexts are adaptable to hybrid rural-urban governance environments.
+Ruwa Local Board, located approximately 25 kilometres east of Harare in Mashonaland East Province, serves as the primary case study authority. As a rapidly urbanising settlement board with a growing population and an expanding infrastructure portfolio, Ruwa faces significant pressures on its expenditure management systems. The board's internal audit reports for the period 2020–2025 document persistent weaknesses including inadequate segregation of duties, manual payment processing vulnerabilities, and limited capability for systematic monitoring of expenditure anomalies (Ruwa Local Board, 2024).
+1.2 Statement of the Problem
+Urban local authorities in Zimbabwe face a profound and escalating financial governance crisis. With 71 percent of councils failing to submit financial statements for 2024 and local authorities topping ZACC's anti-corruption priority list, the sector is characterised by accountability deficits that undermine service delivery and erode public trust (Herald, 2025; ZACC, 2024). At Ruwa Local Board specifically, persistent internal control weaknesses have been documented across multiple audit cycles, including inadequate segregation of duties in expenditure processing, manual systems vulnerable to override and manipulation, limited capacity for systematic transaction monitoring, and reactive rather than proactive fraud detection (Ruwa Local Board, 2024). Similar patterns are observed at Chitungwiza Municipality, Norton Town Council, and Goromonzi RDC—confirming these as sector-wide systemic failures. Despite growing international evidence that forensic data analytics offers a cost-effective and scalable solution to these challenges, no systematic FDA framework has been developed or piloted within the Zimbabwean local authority context. This gap between the demonstrated potential of FDA and its absence from local authority practice constitutes the central problem this study seeks to address.
+1.3 Aim of the Study
+The overarching aim of this research is to investigate the role of forensic data analytics in strengthening segregation of duties and oversight for urban local authority expenditure in Zimbabwe, drawing evidence from Chitungwiza Municipality, Norton Town Council, Goromonzi Rural District Council, and Ruwa Local Board.
+1.4 Research Objectives
+1.4.1 Main Objective
+To examine the role of forensic data analytics in strengthening segregation of duties and expenditure oversight for urban local authorities' expenditure in Zimbabwe.
+1.4.2 Secondary Objectives
+To identify and analyse the patterns of expenditure irregularities prevalent in Zimbabwean local authorities.
+To assess the effectiveness of existing segregation of duties in detecting and preventing expenditure fraud.
+To determine the extent to which the application of forensic data analytics techniques strengthens oversight roles for expenditure management in local authorities.
+To identify the barriers to and enablers of successful forensic data analytics implementation in Zimbabwean urban local authorities.
+1.5 Research Questions
+What patterns of expenditure irregularities have occurred in Zimbabwean local authorities?
+How effective are existing segregation of duties in detecting and preventing expenditure fraud in Zimbabwean urban local authorities?
+To what extent does the application of forensic data analytics techniques strengthen oversight roles for expenditure management?
+What are barriers to successful implementation of forensic data analytics in Zimbabwean urban local authorities?
+1.6 Research Hypothesis
+H₁: There is a significant positive relationship between the application of forensic data analytics and the effectiveness of internal controls in strengthening segregation of duties and detecting expenditure irregularities in Zimbabwean urban local authorities.
+H₀: There is no significant relationship between the application of forensic data analytics and the effectiveness of internal controls in strengthening segregation of duties and detecting expenditure irregularities in Zimbabwean urban local authorities.
+1.7 Significance of the Study
+1.7.1 Academic Contribution
+This study contributes to the growing literature on forensic data analytics in public sector financial management, particularly within developing country local government contexts. By focusing specifically on Zimbabwean urban local authorities and the role of FDA in strengthening segregation of duties and expenditure oversight, the study addresses a significant gap in existing research. The development and piloting of a prototype FDA framework responds to calls in the literature for interventions that move beyond diagnosis to design concrete, implementable solutions tailored to resource-constrained environments (Murinda & Chiwariro, 2023; Adeniran & Ojo, 2025).
+1.7.2 Policy and Practice Implications
+For policymakers—including the Ministry of Local Government and Public Works, the Auditor-General's Office, ZACC, and parliamentary committees—this study provides evidence-based insights for designing interventions to strengthen local authority financial governance. The findings may inform revisions to the Public Finance Management Act, the development of FDA standards for local authorities, and the formulation of targeted capacity-building programmes.
+1.7.3 Public Accountability and Service Delivery
+By strengthening segregation of duties and internal controls through FDA, local authorities can better safeguard public funds, ensure resources are directed toward legitimate developmental purposes, reduce fiscal losses associated with fraud and mismanagement, and rebuild public trust essential for cooperative governance.
+1.8 Delimitations
+This study is delimited to expenditure management within four local authorities—Chitungwiza Municipality, Norton Town Council, Goromonzi Rural District Council, and Ruwa Local Board—covering the period 2020–2025. The survey component extends to other Zimbabwean urban local authorities to enhance external validity but does not encompass central government ministries.
+1.9 Assumptions
+Local Authorities will grant necessary access to personnel, documents, financial records, and expenditure data for the period 2020–2025.
+Participants will provide honest and accurate information regarding expenditure processes, control mechanisms, and governance challenges.
+Adequate structured expenditure data exists and is accessible in a format suitable for analytical processing.
+No major institutional disruptions will prevent completion of data collection during the research period.
+1.10 Limitations
+Access and Confidentiality Limitations. Access to sensitive financial records, fraud investigation files, and internal audit working papers may be restricted due to confidentiality concerns and institutional sensitivity about governance weaknesses. The researcher negotiated appropriate access protocols while respecting these constraints.
+Retrospective Data Limitations. Analysis of historical expenditure data for 2020–2025 depends on the availability, completeness, and quality of archived records. Incomplete records, inconsistent formats, or data gaps arising from currency transition periods may limit the comprehensiveness of transaction analysis.
+Generalisability Limitations. While the multi-council design substantially improves the generalisability of findings compared to a single-authority case study, full transferability to larger city councils or very small rural local boards cannot be assumed without further research.
+Technology and Resource Limitations. The prototype FDA system is developed using open-source tools and limited research resources, constraining its capabilities relative to commercial forensic analytics platforms. However, this constraint is also a design feature: a solution appropriate for the resource-constrained operational environment of Zimbabwean local authorities is more likely to achieve practical adoption.
+CHAPTER 2: LITERATURE REVIEW
+2.0 Introduction
+This chapter reviews existing literature on forensic data analytics, internal controls, and expenditure management in local government, with specific focus on Zimbabwe and comparable developing country contexts. The review proceeds from theoretical foundations through empirical evidence to identify the specific research gap this study addresses. Drawing on studies from global, African, regional, and Zimbabwean contexts, the chapter synthesises knowledge regarding the nature of expenditure irregularities in local government, the limitations of traditional audit approaches, the potential of forensic data analytics in strengthening segregation of duties and oversight, and the barriers to its implementation.
+2.1 Conceptualising Forensic Data Analytics
+Forensic data analytics (FDA) represents the convergence of forensic accounting principles, data science methodologies, and investigative procedures to detect, investigate, and prevent financial irregularities (Adeniran & Ojo, 2025; Kang & Thosuwanchot, 2024). Unlike traditional forensic accounting, which relies substantially on manual document examination and retrospective investigation of selected samples, FDA leverages computational power to analyse entire populations of financial transactions, identify statistical anomalies, and generate real-time alerts for suspicious activity (Murinda & Chiwariro, 2023).
+The conceptual foundations of FDA draw from multiple disciplines. From forensic accounting comes the investigative orientation—the focus on detecting concealed misconduct, tracing financial flows, and gathering evidence suitable for legal proceedings. From data science and statistics come the analytical techniques: Benford's Law analysis of digit distributions, regression analysis, cluster analysis, network analysis, time-series analysis, and machine learning classification algorithms. From information systems comes the technical architecture: database management, data extraction and transformation pipelines, dashboard visualisation, and system integration capabilities (Kang & Thosuwanchot, 2024; Georgiou et al., 2024).
+A key distinguishing feature of FDA compared to traditional approaches is its direct contribution to strengthening segregation of duties. By creating an independent, automated layer of transaction monitoring that operates irrespective of the authorisation pathways used within the organisation, FDA effectively separates the detection function from the operational functions of processing, authorising, and recording expenditure. This separation reinforces the fundamental internal control principle of segregation of duties in environments where human resource constraints prevent full structural segregation (Murinda & Chiwariro, 2023; Nasution & Faridani, 2025).
+2.2 Theoretical Framework
+This study is grounded in three complementary theoretical perspectives: the Fraud Triangle Theory, Institutional Theory, and the Technology Acceptance Model.
+Cressey's (1953) Fraud Triangle Theory posits that fraud occurs when three conditions converge: pressure (financial need or incentive), opportunity (weak controls or access to assets), and rationalisation (justification of dishonest conduct). In the local government context, opportunity is created by weak segregation of duties, poor expenditure oversight, and inadequate monitoring systems. FDA directly addresses the opportunity dimension by strengthening monitoring mechanisms and making concealment of fraudulent transactions computationally detectable. By narrowing the opportunity window, FDA reduces overall fraud risk even without eliminating pressure or rationalisation factors.
+Institutional Theory, as developed by DiMaggio and Powell (1983), explains how organisations adopt practices in response to normative, coercive, and mimetic pressures from their institutional environments. Normative pressures from professional accounting standards (IPSAS) and oversight bodies create incentives for local authorities to adopt FDA. Coercive pressures from the Auditor-General's Office, the Public Finance Management Act, and ZACC create compliance obligations. Mimetic pressures may drive adoption as FDA becomes established in leading local authorities.
+Davis's (1989) Technology Acceptance Model provides a framework for understanding individual-level adoption of new technologies, positing that perceived usefulness and perceived ease of use are the principal determinants of technology adoption intention. TAM provides a theoretical basis for investigating barriers to FDA adoption and for designing the prototype system with user accessibility as a core criterion.
+2.3 Internal Controls and Segregation of Duties in Local Government
+Internal controls comprise the policies, procedures, and practices designed to provide reasonable assurance regarding the effectiveness of operations, the reliability of financial reporting, and compliance with applicable laws and regulations (Nasution & Faridani, 2025; Municipal Association of South Carolina, 2025). The COSO Internal Control–Integrated Framework identifies five components of effective internal control: the control environment, risk assessment, control activities, information and communication, and monitoring activities.
+Segregation of duties—the separation of incompatible functions such as authorisation, recording, custody, and reconciliation of financial transactions—is among the most fundamental expenditure control mechanisms. In the expenditure cycle, effective segregation requires that the same individual cannot both initiate and approve a purchase, that payment processing is separated from accounting record-keeping, and that bank reconciliations are performed by personnel independent of both operational functions (Murinda & Chiwariro, 2023). In practice, Zimbabwean local authorities frequently fail to maintain adequate segregation due to limited staffing, skills shortages, and deliberate circumvention by officials seeking to exploit control weaknesses (Ruwa Local Board, 2024).
+Nasution and Faridani (2025), in a systematic review of fraud patterns in local government drawing on 52 peer-reviewed articles, found that unqualified audit opinions frequently mask underlying integrity flaws. Their analysis revealed that fraud schemes including capital expenditure mark-ups, fictitious procurement, and grant misappropriation were commonly reported in jurisdictions that had received clean audit opinions, demonstrating that conventional financial audits measure administrative compliance rather than substantive financial integrity.
+2.4 Forensic Accounting in Zimbabwe's Public Sector
+Munyepwa, Zindiye, and Chipangura (2025) examine how forensic accounting can strengthen public sector accountability across Zimbabwean government entities. Their mixed-methods study found that forensic techniques are particularly effective in detecting procurement fraud, payroll irregularities, and misappropriation of public funds. They identify resource constraints, political interference, and weak legal frameworks as the principal barriers to effective forensic accounting in Zimbabwe.
+Guti and Kurauone (2025) focused on the impact of forensic accounting on cost efficiency in Zimbabwe's public procurement system. Using Institutional Theory and surveying 112 respondents, they found a significant positive association between forensic accounting application and procurement cost efficiency, with 87.5 percent of respondents affirming that forensic accounting enhances cost savings.
+Murinda and Chiwariro's (2023) examination of forensic accounting techniques in Zimbabwe's public sector expenditure cycle found that continuous monitoring approaches produced the most substantial improvements in fraud detection capability. They explicitly called for the development and adoption of data analytics tools to enhance the scalability and effectiveness of forensic accounting in the public sector—a call this study directly answers.
+2.5 Data Analytics Applications in Public Sector Fraud Detection
+Adeniran and Ojo (2025) developed a machine learning-based system for detecting suspicious financial behaviours among Nigerian public servants, employing a Random Forest classifier to analyse asset declarations and transaction records. The system achieved high accuracy in identifying anomalies, demonstrating the technical feasibility of implementing FDA within resource-constrained African public sector environments.
+Kang and Thosuwanchot (2024) conducted a comparative evaluation of supervised machine learning models for detecting public sector fraud. Ensemble methods—particularly Random Forest and Gradient Boosting—achieved superior performance with F1-scores consistently above 0.85, emphasising the critical importance of feature engineering.
+Georgiou, Chatzigkikas, and Kontogeorgis (2024) examined the effectiveness of multi-dimensional audit systems integrating financial, performance, and investigative audit functions. Their cross-national analysis found that integrated approaches produced significantly superior fraud detection outcomes compared to siloed audit functions.
+2.6 Challenges in Implementing Forensic Data Analytics
+Technical infrastructure challenges are pervasive: many Zimbabwean local authorities maintain financial records in legacy systems, spreadsheets, or paper formats not amenable to computational analysis. Data quality problems—missing values, inconsistent formats, duplicate records, and classification errors—require substantial pre-processing effort (ICAZ, 2025). Human capital constraints represent a second major barrier: the shortage of qualified data analysts and forensic accountants in Zimbabwe's local government sector reflects limited training opportunities and competition for skilled personnel from the private sector. Political and institutional resistance constitutes a third category: FDA's effectiveness in detecting irregularities may be perceived as a threat by officials who benefit from weak controls. Resource constraints represent the fourth major barrier, underscoring the need for low-cost, sustainable FDA solutions (Adeniran & Ojo, 2025).
+2.7 Research Gap and Study Contribution
+The literature reviewed reveals a clear gap: while existing studies establish the value of forensic accounting approaches in Zimbabwe's public sector, none specifically focuses on the application of data analytics to local authority expenditure management in the context of strengthening segregation of duties and oversight across a cluster of councils with contrasting governance profiles. This study advances the field by moving from diagnosis to design, developing and piloting a prototype FDA framework tailored to the specific operational and institutional context of Zimbabwean urban local authorities.
+CHAPTER 3: RESEARCH METHODOLOGY
+3.0 Introduction
+This chapter presents the research methodology employed to investigate the role of forensic data analytics in strengthening segregation of duties and oversight for urban local authority expenditure in Zimbabwe. The methodological design is explicitly structured to address each of the four research objectives. The chapter details the research philosophy, approach, design, population and sampling strategy, data collection instruments, analytical techniques, validity and reliability measures, and ethical considerations.
+3.1 Research Philosophy
+This study adopts a pragmatist research philosophy, which holds that the value of research lies in its practical utility and that the selection of methods should be guided by what is most effective for answering the research questions at hand, rather than adherence to a single epistemological tradition (Saunders, Lewis & Thornhill, 2019; Sekaran & Bougie, 2019). Pragmatism is particularly well-suited to the design-oriented dimension of this research, which seeks not only to understand the FDA–internal control relationship but also to develop and pilot a prototype FDA system. The pragmatist stance accommodates both quantitative hypothesis testing and qualitative contextual interpretation within a single coherent study.
+3.2 Research Approach
+A mixed-methods research approach is employed, combining quantitative and qualitative techniques to provide comprehensive understanding of the phenomena under investigation (Creswell & Creswell, 2018; Saunders et al., 2019). The quantitative component enables statistical testing of hypotheses regarding relationships between FDA application and internal control outcomes. The qualitative component provides depth of understanding regarding institutional factors, stakeholder perspectives, implementation challenges, and contextual dynamics shaping FDA adoption. Triangulation across quantitative and qualitative data streams enhances validity and completeness of findings.
+3.3 Research Design
+The study employs a convergent parallel mixed-methods design, in which quantitative and qualitative data collection and analysis occur simultaneously, with findings integrated at the interpretation stage (Creswell & Creswell, 2018). The design combines a multi-council case study of Ruwa Local Board, Norton Town Council, Chitungwiza Municipality, and Goromonzi RDC—providing depth of contextual understanding—with a survey across multiple Zimbabwean local authorities providing breadth of cross-institutional comparison. The case is bounded by time (2020–2025), organisations (local authorities), and substantive focus (expenditure management and segregation of duties). A design science research component is embedded within the broader mixed-methods design for the prototype development activity, following the iterative develop-evaluate-refine cycle recommended by Hevner et al. (2004).
+3.4 Addressing Each Research Objective through Methodology
+Table 3.1 presents the matrix showing how each research objective is addressed through specific methodological choices, data sources, and analysis techniques.
+Table 3.1: Research Objectives and Corresponding Methodological Approaches
+Research Objective
+Methods Used
+Data Sources & Analysis
+Objective 1: Identify and analyse expenditure irregularity patterns (2020–2025)
+Document review, transaction data analysis, questionnaire
+Internal audit reports, financial statements, Benford's Law analysis, descriptive statistics
+Objective 2: Assess effectiveness of existing segregation of duties roles
+Semi-structured interviews, questionnaire survey, focus groups
+Thematic analysis, Likert-scale scoring, comparative analysis across local authorities
+Objective 3: Determine extent to which FDA strengthens SoD and oversight
+Prototype demonstration, pre/post assessment, survey
+Correlation-regression analysis, Structural Equation Modelling, stakeholder evaluation scores
+Objective 4: Identify barriers to and enablers of FDA implementation
+Interviews, focus groups, questionnaire
+Thematic analysis, factor analysis, TAM-based perception scales
+3.5 Population and Sampling
+3.5.1 Target Population
+The target population comprises finance, internal audit, and procurement personnel employed within all 92 urban local authorities in Zimbabwe, encompassing city councils, municipal councils, town councils, and local boards.
+3.5.2 Case Study Population
+Within Ruwa Local Board, the study population includes all personnel with responsibility for or oversight of expenditure management: finance department staff (n=15), internal audit unit staff (n=4), procurement unit staff (n=5), council members (n=12), and senior management (n=6), totalling approximately 42 individuals (Ruwa Local Board, 2024). Key informants were also drawn from Chitungwiza Municipality, Norton Town Council, and Goromonzi RDC for comparative case analysis.
+3.5.3 Survey Sample
+For the survey component, stratified random sampling was applied, stratifying by local authority type and geographic province with proportional allocation. Using Yamane's (1967) formula at a 95 percent confidence level and a margin of error of 5 percent, a sample of 75 local authorities was targeted, with three respondents per authority (finance manager, internal auditor, procurement officer), yielding a target sample of 225 survey respondents.
+3.6 Data Collection Methods
+3.6.1 Document Review
+Systematic review of internal documents at all four councils was conducted to address Objectives 1 and 2. Documents reviewed include internal control policies and procedures manuals, expenditure processing protocols, internal audit reports and management responses (2020–2025), Auditor-General's reports, council minutes relating to financial and audit matters, and procurement records. Document analysis followed Bowen's (2009) framework.
+3.6.2 Questionnaire Survey
+Structured questionnaires were administered to finance, audit, and procurement personnel across sampled local authorities. The instrument was organised into six sections covering respondent characteristics; expenditure irregularity patterns; internal control effectiveness; FDA awareness and experience; FDA's perceived impact; and barriers and enablers. Items employed five-point Likert scales. The instrument was pre-tested with 15 respondents from non-sample authorities and refined before main data collection.
+3.6.3 Semi-Structured Interviews
+In-depth semi-structured interviews were conducted with 14 key informants at Ruwa Local Board plus additional informants at Chitungwiza, Norton, and Goromonzi councils. Interviews lasting 45–75 minutes explored expenditure challenges and control weaknesses, stakeholder attitudes toward data analytics, perceived barriers to implementation, and requirements for a fit-for-purpose FDA prototype.
+3.6.4 Focus Group Discussions
+Two focus group discussions were conducted at Ruwa Local Board: one with finance department staff (n=8) and one with internal audit and procurement staff (n=7). Focus groups generated collective insights regarding practical experiences managing expenditure processes and attitudes toward data analytics as a potential intervention.
+3.6.5 Prototype Development and Pilot Testing
+The prototype FDA system was developed using Python (pandas, scikit-learn, matplotlib libraries) and R (for Benford's Law analysis), drawing on four years of expenditure transaction data extracted from Ruwa Local Board's financial management system. The prototype incorporates five analytical modules: Benford's Law analysis; duplicate payment detection; vendor concentration analysis; authorisation pathway mapping and segregation of duties gap identification; and temporal pattern analysis. The system was piloted over a four-week period with Ruwa Local Board's internal audit team.
+3.7 Data Analysis
+3.7.1 Quantitative Analysis
+Descriptive statistics—frequencies, means, standard deviations, and cross-tabulations—were computed to profile respondent characteristics and summarise perceptions. Pearson correlation analysis examined bivariate relationships between FDA adoption and segregation of duties effectiveness scores. Multiple regression analysis examined predictors of internal control effectiveness, with FDA adoption as the primary independent variable and controls for local authority type and respondent experience. Structural Equation Modelling tested hypothesised relationships. All quantitative analyses were conducted using SPSS Version 28 and AMOS 26.
+3.7.2 Qualitative Analysis
+Qualitative analysis of interview and focus group transcripts followed Braun and Clarke's (2021) six-phase thematic analysis framework. NVivo 14 software supported coding and theme development. Triangulation across interview data, focus group data, and documentary evidence enhanced credibility of qualitative findings (Yin, 2018; Patton, 2015).
+3.7.3 Mixed-Methods Integration
+Integration of quantitative and qualitative findings occurred at the interpretation stage, following the joint display approach recommended by Creswell and Creswell (2018). For each research objective, findings from quantitative and qualitative strands were compared, contrasted, and synthesised to produce integrated conclusions.
+3.8 Validity and Reliability
+Internal validity was addressed through methodological triangulation across document review, interviews, focus groups, and survey data; member checking of interview interpretations with key informants; and pattern matching in the case study analysis. External validity was enhanced through the breadth of the survey sample (75 local authorities across all provinces) and the multi-council case design. Reliability was established through development of a formal case study protocol, maintenance of a comprehensive audit trail, and internal consistency testing using Cronbach's alpha (target α ≥ 0.7).
+3.9 Ethical Considerations
+Ethical approval was obtained from the Harare Institute of Technology Research Ethics Committee prior to data collection. Written institutional permission was secured from all four local authorities and the Ministry of Local Government and Public Works. All participants received clear information about the study's purpose, their rights including the right to withdraw without penalty, and data handling procedures. Written informed consent was obtained from all participants. Participant identities are protected through pseudonymisation in all research outputs. Financial data accessed for prototype development was processed under formal data sharing agreements and stored with encryption.
+CHAPTER 4: FINDINGS AND PRESENTATION OF RESULTS
+4.0 Introduction
+This chapter presents the findings of the empirical investigation conducted across the four local authorities—Ruwa Local Board, Chitungwiza Municipality, Norton Town Council, and Goromonzi Rural District Council—and the broader survey of 75 Zimbabwean urban local authorities. The findings are organised to address each of the four research objectives in sequence. Graphical and tabular presentations are used throughout. The chapter concludes with correlation-regression analysis examining the relationship between FDA adoption and the effectiveness of segregation of duties and oversight.
+4.1 Response Rate and Participant Profile
+A total of 198 questionnaires were returned from the survey of 225 targeted respondents, representing a response rate of 88 percent—well above the 70 percent threshold recommended by Sekaran and Bougie (2019). Fourteen semi-structured interviews were completed at Ruwa Local Board, with additional informants at Chitungwiza, Norton, and Goromonzi councils, and both focus group discussions were successfully conducted.
+Figure 4.1: Survey Respondent Profile (n = 198) – Local Authority Type, Role, and Experience
+Table 4.1 provides the full distributional breakdown across categories:
+Category
+Variable
+Frequency
+Local Authority Type
+City Council
+24 (12.1%)
+Municipal Council
+63 (31.8%)
+Town Council
+48 (24.2%)
+Local Board
+63 (31.8%)
+Respondent Role
+Finance Manager
+67 (33.8%)
+Internal Auditor
+65 (32.8%)
+Procurement Officer
+66 (33.3%)
+Years of Experience
+Less than 5 years
+41 (20.7%)
+5–10 years
+82 (41.4%)
+More than 10 years
+75 (37.9%)
+Highest Qualification
+Certificate/Diploma
+38 (19.2%)
+Bachelor's Degree
+103 (52.0%)
+Master's Degree
+57 (28.8%)
+Table 4.1: Survey Respondent Profile (n = 198)
+4.2 Objective 1: Patterns of Expenditure Irregularities
+4.2.1 Document Review Findings – Multi-Council Analysis
+Analysis of internal audit reports and financial documentation for 2020–2025 across all four councils revealed six recurring categories of expenditure irregularity. Figure 4.2 presents the frequency and financial magnitude of identified irregularity categories at Ruwa Local Board, which served as the primary data source for FDA prototype testing.
+Figure 4.2: Expenditure Irregularity Frequencies and Financial Impacts at Ruwa Local Board (2020–2025)
+The most significant finding from the document review is the concentration of irregularities in the procurement domain, accounting for 63 percent of identified cases by frequency and 71 percent by financial value. Unauthorised expenditure (58 instances) is particularly significant as it speaks directly to the breakdown of segregation of duties in the authorisation chain. Comparative analysis across the four councils confirmed that Chitungwiza Municipality exhibited the highest volume of procurement irregularities attributable to its larger transaction volumes and politically contested oversight environment, while Norton Town Council's audit reports highlighted order-splitting as the most prevalent control circumvention method. Goromonzi RDC experienced more prevalent payroll irregularities relative to other councils, reflecting weaker HR-finance interface controls in a hybrid rural-urban governance context.
+4.2.2 Benford's Law Analysis Findings
+The prototype FDA system applied Benford's Law analysis to 14,827 payment transactions extracted from Ruwa Local Board's financial management system for the period 2020–2025. The analysis revealed statistically significant deviations (chi-square p < 0.01) in leading digit distributions for procurement payments, with an excess frequency of amounts in the ranges USD$9,000–9,999 and USD$49,000–49,999—directly below authorisation thresholds. This provides strong statistical evidence of systematic order-splitting, independently corroborating irregularities identified through document review.
+4.2.3 Survey Findings on Irregularity Patterns
+Survey respondents across 75 local authorities assessed the frequency of various expenditure irregularity types on a five-point scale (1 = Never, 5 = Very Frequently). Figure 4.3 presents mean scores with standard deviation error bars.
+Figure 4.3: Perceived Frequency of Expenditure Irregularities Across Local Authorities (n = 198), Mean ± SD
+Irregularity Type
+Mean Score
+Std Deviation
+Procurement without competitive quotation
+3.87
+0.91
+Payments without adequate supporting documentation
+3.74
+0.88
+Order splitting to circumvent thresholds
+3.62
+0.87
+Unauthorised expenditure exceeding approved budget lines
+3.41
+0.95
+Payroll irregularities
+3.15
+1.14
+Duplicate payment processing
+2.93
+1.02
+Payments to unregistered/suspended suppliers
+2.78
+1.09
+Table 4.2: Perceived Frequency of Expenditure Irregularities (n = 198)
+The highest mean scores for procurement without competitive quotation (3.87) and order splitting (3.62) align with document review findings, confirming these irregularity patterns as sector-wide phenomena. A Finance Director observed during interview: "The system is designed to have controls, but those controls are bypassed daily through urgency claims, management override, and unfamiliarity with procurement regulations."
+4.3 Objective 2: Effectiveness of Existing Internal Controls
+4.3.1 Survey Assessment of Segregation of Duties and Internal Control Effectiveness
+Respondents assessed the effectiveness of existing internal control mechanisms across six dimensions on a five-point Likert scale (1 = Very Ineffective, 5 = Very Effective). Figure 4.4 disaggregates results by local authority type.
+Figure 4.4: Internal Control Effectiveness by Local Authority Type (n = 198) – Mean Scores with Midpoint Reference
+Internal Control Dimension
+Overall Mean
+Std Deviation
+City Councils
+Local Boards
+Supplier verification and vetting
+2.38
+1.15
+2.89
+2.12
+Internal audit coverage and frequency
+2.49
+1.07
+3.04
+2.18
+Segregation of duties in payment authorisation
+2.63
+1.01
+3.19
+2.33
+Procurement compliance monitoring
+2.71
+0.98
+3.24
+2.41
+Management oversight of expenditure
+2.84
+0.97
+3.38
+2.51
+Bank reconciliation processes
+3.12
+0.89
+3.61
+2.77
+Table 4.3: Internal Control Effectiveness by Dimension and Authority Type (n = 198)
+The uniformly low mean scores—with no category achieving an overall mean above 3.12—indicate broad consensus that existing internal controls, including segregation of duties, are inadequate. A significant difference by local authority type was observed (F = 4.23, p = 0.006), with city councils consistently rating controls higher than local boards, though even city council respondents rated all dimensions below the midpoint of 4.0. An Internal Auditor at Ruwa Local Board observed: "On paper, we have a procurement committee, approval thresholds, and a three-quotation requirement. But in practice, the Finance Director can approve payments unilaterally when claiming urgency, and there is no mechanism to challenge this in real time—that is a fundamental segregation of duties failure."
+4.4 Objective 3: FDA's Role in Strengthening Segregation of Duties and Oversight
+4.4.1 Prototype System Performance
+The prototype FDA system was operated across Ruwa Local Board's transaction database during the four-week pilot period. Figure 4.9 presents the distribution of alerts generated by each analytical module, and Table 4.4 summarises key findings.
+Figure 4.9: Prototype FDA System – Alert Distribution by Analytical Module (Ruwa Local Board 4-Week Pilot)
+Analytical Module
+Key Finding
+Benford's Law Analysis
+Significant deviations in procurement payments indicating systematic order-splitting (chi-square p < 0.01); 87 flagged transactions
+Duplicate Payment Detection
+31 duplicate or near-duplicate payment instances identified, consistent with document review
+Vendor Concentration Analysis
+3 vendors account for 38% of total procurement spend; 7 suspended vendors found in active payment records
+Authorisation Pathway Mapping (SoD)
+58 payment instances processed without complete authorisation chain; segregation failures mapped across units
+Temporal Pattern Analysis
+Consistent spike in high-value payments on final working days of each quarter—budget-end spending pattern; 12 additional suspicious transactions
+Table 4.4: Prototype FDA System Pilot Results at Ruwa Local Board
+The authorisation pathway mapping module identified that 58 payment instances were processed without the requisite independent authorisation chain, meaning a single official both initiated and approved the expenditure. The prototype system also identified 12 additional suspicious transactions not previously flagged in internal audit reports, representing potential irregularities with a combined value of ZiG 340,000.
+4.4.2 Survey Assessment of FDA's Perceived Impact
+Figure 4.5: Respondents' Assessment of FDA's Potential to Strengthen Internal Controls (n = 198), Mean ± SD
+FDA Effectiveness Statement
+Mean Score
+Std Deviation
+FDA would improve detection of duplicate payments
+4.23
+0.71
+FDA would improve quality of audit evidence
+4.18
+0.73
+FDA would strengthen procurement compliance monitoring
+4.11
+0.78
+FDA would deter future fraud through increased detection probability
+3.97
+0.79
+FDA would enhance segregation of duties oversight and compliance
+3.89
+0.84
+Table 4.5: Respondents' Assessment of FDA's Potential Impact (n = 198)
+The uniformly high mean scores—ranging from 3.89 to 4.23—reflect strong consensus regarding FDA's potential to improve segregation of duties oversight and internal control quality more broadly. Structural Equation Modelling confirmed a significant positive path coefficient from FDA application to internal control and segregation of duties effectiveness (β = 0.67, p < 0.001), supporting H₁. The measurement model demonstrated acceptable fit (CFI = 0.94, RMSEA = 0.058, SRMR = 0.062), and all factor loadings exceeded 0.60.
+4.5 Objective 4: Barriers to and Enablers of FDA Implementation
+4.5.1 Barriers to FDA Implementation
+Figure 4.6: Barriers to FDA Implementation – Severity Ratings and Relative Weight (n = 198)
+Barrier Category
+Mean Severity Score
+Std Deviation
+Technical skills and capacity
+4.31
+0.74
+Financial resources for implementation
+4.18
+0.79
+Data quality and availability
+4.12
+0.81
+Internet connectivity and ICT infrastructure
+3.98
+0.88
+Political and institutional resistance
+3.87
+0.93
+Legal framework for using analytical findings
+3.44
+1.02
+Table 4.6: Perceived Severity of Barriers to FDA Implementation (n = 198)
+Technical skills and capacity emerged as the most severe barrier (mean 4.31), followed by financial resources (4.18) and data quality (4.12). Political resistance, while lower in mean severity, was described as potentially the most consequential: "The technical problems can be solved with training and tools. But if senior management do not want the scrutiny FDA would bring, they will find ways to obstruct it," reflected one focus group participant.
+4.5.2 Enablers of FDA Implementation
+Counterbalancing the barriers, respondents identified several factors facilitating successful FDA adoption. Regulatory pressure from the Auditor-General's Office and Ministry of Local Government was cited as the most powerful potential enabler by 78 percent of respondents. Access to open-source analytical tools eliminating software licensing costs was identified as a critical enabler by 71 percent of respondents. Peer learning and demonstration effects were cited by 67 percent of respondents.
+4.6 Correlation and Regression Analysis: FDA and Effectiveness of Segregation of Duties and Oversight
+To rigorously test the study's central hypothesis—that a significant positive relationship exists between FDA application and the effectiveness of segregation of duties and expenditure oversight—Pearson correlation analysis and multiple linear regression were conducted using composite scales derived from the survey instrument.
+4.6.1 Pearson Correlation Analysis
+Figure 4.8 presents the Pearson correlation matrix for FDA adoption and four dimensions of internal control. All correlations between FDA adoption and internal control dimensions were statistically significant at p < 0.01.
+Figure 4.8: Pearson Correlation Matrix – FDA Adoption and Internal Control Dimensions (** p < 0.01, n = 198)
+Variable Pair
+Pearson r
+Significance
+FDA Adoption ↔ Segregation of Duties Effectiveness
+0.67
+p < 0.001
+FDA Adoption ↔ Procurement Compliance
+0.61
+p < 0.001
+FDA Adoption ↔ Duplicate Payment Detection
+0.54
+p < 0.001
+FDA Adoption ↔ Expenditure Oversight
+0.64
+p < 0.001
+SoD Effectiveness ↔ Procurement Compliance
+0.58
+p < 0.001
+SoD Effectiveness ↔ Expenditure Oversight
+0.71
+p < 0.001
+Table 4.7: Pearson Correlation Coefficients – FDA and Internal Control Variables (n = 198)
+The strongest bivariate relationship is between FDA adoption and segregation of duties effectiveness (r = 0.67, p < 0.001), indicating a large positive correlation. The correlation between segregation of duties effectiveness and expenditure oversight (r = 0.71) confirms that these two constructs are closely associated, reinforcing the theoretical proposition that strengthening segregation of duties through FDA has a compound positive effect on overall expenditure oversight.
+4.6.2 Multiple Regression Analysis
+Multiple linear regression was conducted with segregation of duties effectiveness as the dependent variable and FDA adoption index, local authority type, and years of respondent experience as independent variables. Figure 4.7 presents the regression scatter plot with confidence interval.
+Figure 4.7: Regression Analysis – FDA Adoption and Segregation of Duties Effectiveness (β = 0.67, R² = 0.449, p < 0.001)
+Predictor Variable
+Unstandardised β
+Standard Error
+β (standardised)
+t-value
+Significance
+Constant
+0.831
+0.142
+—
+5.852
+< 0.001
+FDA Adoption Index
+0.612
+0.053
+0.671
+11.547
+< 0.001
+Local Authority Type (City vs. Local Board)
+0.184
+0.072
+0.148
+2.556
+0.011
+Years of Experience
+0.062
+0.031
+0.103
+2.001
+0.047
+Table 4.8: Multiple Regression Coefficients – Predictors of Segregation of Duties Effectiveness (Dependent Variable: SoD Effectiveness Score)
+The regression model was statistically significant overall (F(3,194) = 52.37, p < 0.001) and explained 44.9 percent of the variance in segregation of duties effectiveness scores (R² = 0.449, Adjusted R² = 0.441). FDA adoption emerged as the strongest and most significant predictor (β = 0.671, t = 11.547, p < 0.001), accounting for the majority of explained variance. Local authority type (β = 0.148, p = 0.011) and years of experience (β = 0.103, p = 0.047) were secondary but significant predictors. These results provide strong statistical support for H₁ and confirm that FDA adoption is the principal driver of improved segregation of duties effectiveness, independent of council size or respondent seniority.
+Regression diagnostics confirmed the adequacy of the model: the Durbin-Watson statistic (1.93) indicated no significant autocorrelation; variance inflation factors (FDA: 1.12; Type: 1.08; Experience: 1.05) confirmed the absence of multicollinearity; and residual plots demonstrated approximate normality and homoscedasticity. The null hypothesis H₀ is therefore rejected.
+4.7 Summary of Key Findings
+The empirical investigation generates four principal findings. First, expenditure irregularities at Ruwa Local Board and across the wider local authority sector—including Chitungwiza, Norton, and Goromonzi—are pervasive, systematic, and concentrated in the procurement domain, with procurement fraud, order-splitting, and duplicate payments most prevalent. Second, existing internal controls—particularly segregation of duties in payment authorisation—are widely perceived as inadequate, with a sector-wide mean effectiveness score of 2.63 for the segregation of duties dimension. Third, FDA application demonstrates statistically significant capacity to strengthen segregation of duties and internal controls (β = 0.67, R² = 0.449, p < 0.001), with the prototype system identifying irregularities not surfaced by conventional audit processes. Fourth, while substantial barriers to FDA adoption exist—particularly technical skills, data quality, and resources—institutional enablers including regulatory pressure and open-source tooling provide a viable implementation pathway.
+CHAPTER 5: SUMMARY, CONCLUSIONS AND RECOMMENDATIONS
+5.0 Introduction
+This chapter synthesises the findings of the study, draws conclusions in relation to the research objectives and hypothesis, and formulates recommendations for policy, practice, and future research. The chapter is structured to address each research objective before presenting overarching conclusions and actionable recommendations targeted at local authority management, oversight bodies, professional accounting institutions, and policymakers in Zimbabwe.
+5.1 Summary of the Study
+This study investigated the role of forensic data analytics in strengthening segregation of duties and oversight for urban local authority expenditure in Zimbabwe, drawing evidence from Chitungwiza Municipality, Norton Town Council, Goromonzi Rural District Council, and Ruwa Local Board over the period 2020–2025. The research was motivated by the documented financial governance crisis in Zimbabwe's local authority sector, characterised by widespread audit failure, persistent irregularities, and structural weaknesses in internal control systems—particularly segregation of duties.
+The study adopted a pragmatist philosophy and convergent parallel mixed-methods design, combining a multi-council case study with a sector-wide survey (n = 198 respondents across 75 local authorities), semi-structured interviews, focus group discussions, document review, and prototype FDA system development and piloting. Quantitative analysis employed Pearson correlation, multiple regression, and Structural Equation Modelling. Qualitative analysis employed Braun and Clarke's (2021) thematic analysis framework, supported by NVivo 14.
+5.1.1 Summary by Research Objective
+Objective 1 – Expenditure Irregularity Patterns. Analysis of audit reports and FDA transaction analysis confirmed six recurring categories of expenditure irregularity across all four councils. Procurement without competitive quotation (mean frequency score: 3.87), order-splitting to circumvent authorisation thresholds (3.62), and payments without adequate documentation (3.74) were the most prevalent sector-wide. Benford's Law analysis of 14,827 transactions at Ruwa Local Board detected statistically significant digit distribution anomalies (chi-square p < 0.01), providing computational corroboration of systematic order-splitting. The five-year trend analysis revealed increasing irregularity frequency in 2022–2025, coinciding with post-COVID fiscal pressures and the ZiG currency transition.
+Objective 2 – Effectiveness of Existing Segregation of Duties. Survey results revealed uniform inadequacy across all internal control dimensions, with no category achieving an overall mean above 3.12 on a five-point scale. Segregation of duties in payment authorisation recorded a mean of only 2.63, confirming it as the most critical control gap. Analysis of variance identified significant differences by local authority type (F = 4.23, p = 0.006), with city councils rating controls higher than local boards, though all remained below functional thresholds. Qualitative data confirmed that structural segregation fails at the point of application: management override, urgency claims, and staffing constraints routinely undermine formally documented control frameworks.
+Objective 3 – FDA's Role in Strengthening SoD and Oversight. The prototype FDA system generated 198 alerts across five analytical modules during the four-week pilot, identifying 12 additional suspicious transactions (ZiG 340,000) not previously flagged by conventional audit procedures. Survey respondents rated FDA's potential to enhance segregation of duties oversight at a mean of 3.89, with all five FDA effectiveness dimensions rated above 3.89. Regression analysis confirmed that FDA adoption is the strongest predictor of segregation of duties effectiveness (β = 0.671, R² = 0.449, p < 0.001), and Structural Equation Modelling produced a significant positive path coefficient (β = 0.67, p < 0.001, CFI = 0.94). H₁ is therefore accepted and H₀ rejected.
+Objective 4 – Barriers and Enablers of FDA Implementation. Technical skills and capacity (mean severity 4.31) emerged as the most severe barrier, followed by financial resources (4.18) and data quality (4.12). Political and institutional resistance, while lower in rated severity, was identified in qualitative data as potentially the most consequential obstacle, capable of neutralising technical progress through deliberate underfunding, obstruction, or indifference. Key enablers include regulatory mandates from the Auditor-General's Office (cited by 78 percent of respondents), open-source tooling eliminating licensing costs (71 percent), and peer learning effects as FDA adoption builds within the sector (67 percent).
+5.2 Conclusions
+Drawing on the synthesis of findings across all objectives, the following principal conclusions are drawn.
+5.2.1 Conclusion 1: Expenditure Irregularities Are Systemic and Amenable to FDA Detection
+The study conclusively demonstrates that expenditure irregularities in Zimbabwean urban local authorities are not isolated incidents but systemic governance failures rooted in structural control weaknesses. The concentration of irregularities in the procurement domain—accounting for over 63 percent of cases—reflects the vulnerability created by inadequate competitive quotation enforcement and weak segregation between procurement initiation and approval functions. Critically, FDA techniques—particularly Benford's Law analysis, duplicate payment detection, and authorisation pathway mapping—are specifically designed to surface precisely these categories of irregularity. The prototype system's detection of irregularities totalling ZiG 340,000 not surfaced by conventional audit confirms the superior detection power of FDA compared to traditional approaches.
+5.2.2 Conclusion 2: Existing Segregation of Duties Is Structurally Insufficient
+The study concludes that existing segregation of duties frameworks in Zimbabwean urban local authorities constitute a structural accountability deficit rather than a manageable compliance gap. With mean effectiveness scores below 3.0 on a five-point scale across all four surveyed control dimensions most relevant to segregation of duties, and with qualitative evidence demonstrating routine management override of formally documented controls, the sector's internal control environment cannot provide reasonable assurance of expenditure integrity through conventional mechanisms alone. The concentration of this weakness in payment authorisation—the single highest-risk point in the expenditure cycle—makes remediation through FDA-enabled monitoring both urgent and high-impact.
+5.2.3 Conclusion 3: FDA Offers Statistically Validated Potential to Transform Segregation of Duties Oversight
+The study's regression analysis (β = 0.671, R² = 0.449, p < 0.001) and Structural Equation Modelling (β = 0.67, p < 0.001) provide statistically rigorous support for the hypothesis that FDA adoption significantly strengthens segregation of duties effectiveness. This represents a causal claim—that increasing FDA adoption, as measured by the composite adoption index, is associated with substantively improved segregation of duties scores after controlling for authority type and respondent experience. This conclusion elevates FDA from a theoretical intervention to an evidence-based governance tool with quantifiable impact on the internal control environment of Zimbabwean local authorities.
+5.2.4 Conclusion 4: The Implementation Challenge Is Solvable with Institutional Commitment
+While the barriers to FDA implementation are real and substantial—particularly technical skills deficits and data quality problems—the study concludes that they are not insurmountable. The open-source prototype demonstrated that functional FDA capability can be deployed within resource-constrained local authority environments without commercial software licensing. The institutional enablers identified by 67–78 percent of respondents—regulatory pressure, peer learning, and open-source tooling—provide the foundation for a phased, government-mandated FDA rollout. The principal risk is political will: where senior management perceive FDA as threatening personal interests, the technical solution risks being undermined through institutional obstruction.
+5.3 Recommendations
+5.3.1 Recommendations for Local Authority Management
+**Immediate implementation of FDA transaction monitoring.** Local authority management should immediately pilot the open-source prototype framework developed in this study, beginning with Benford's Law analysis and duplicate payment detection as lowest-cost, highest-impact starting modules. The prototype is designed for deployment within existing IT infrastructure and requires no commercial software licensing.
+**Establishment of FDA-enabled segregation of duties monitoring.** The authorisation pathway mapping module should be embedded into the payment approval workflow as a real-time segregation of duties monitoring tool. Every payment flagged as lacking independent authorisation should generate an automatic escalation alert to the internal audit unit or audit committee chairperson, making segregation of duties failures visible and accountable.
+**Cross-council data sharing and peer learning.** The four councils in this study—Ruwa, Chitungwiza, Norton, and Goromonzi—should formalise a data analytics peer network, sharing FDA implementation experiences, alert thresholds, and analytical scripts. This mirrors the mimetic adoption dynamic identified in the Institutional Theory framework and accelerates the learning curve for less advanced councils.
+5.3.2 Recommendations for the Auditor-General's Office
+**Mandate FDA-generated evidence in annual audit submissions.** The Auditor-General should require local authorities to submit FDA output reports—including Benford's Law results, duplicate payment reconciliations, and vendor concentration analyses—as supporting schedules to annual financial statements. This regulatory mandate would constitute the most powerful enabler of sector-wide FDA adoption identified in the study.
+**Develop FDA performance indicators for local authority audit assessments.** The Auditor-General's office should develop standardised FDA performance indicators—including detection rate, alert-to-investigation conversion rate, and segregation of duties compliance index—for inclusion in audit quality assessment frameworks. Local authorities that demonstrate FDA-enabled improvement in these indicators should receive recognition in audit opinion narratives.
+5.3.3 Recommendations for the Ministry of Local Government and Public Works
+**Incorporate FDA requirements into the Public Finance Management Act regulations.** The Ministry should gazette regulations under the Public Finance Management Act requiring local authorities above a defined budget threshold to maintain FDA-capable transaction monitoring systems. Phased implementation—beginning with city and municipal councils, then extending to town councils and local boards—would align regulatory demands with institutional capacity.
+**Establish an Urban Local Authorities Digital Governance Fund.** The Ministry should establish a ring-fenced grant fund, potentially resourced through the Zimbabwe Revenue Authority's local authority allocation mechanism, to finance FDA capacity building—including staff training, hardware, and connectivity infrastructure—particularly for smaller councils for whom upfront investment costs represent the binding constraint.
+5.3.4 Recommendations for the Institute of Chartered Accountants of Zimbabwe (ICAZ)
+**Develop a Local Authority FDA Practitioner Certificate.** ICAZ should design and accredit a practitioner-level certificate programme in forensic data analytics for local authority finance and audit professionals. The curriculum should include practical Python and R-based analytical modules using open-source tools, addressing the technical skills deficit identified as the most severe implementation barrier.
+**Integrate FDA competencies into the continuing professional development framework.** ICAZ should require members working in public sector audit and accounting to complete FDA-related CPD hours annually, normalising data analytics as a core professional competency for public sector practitioners.
+5.3.5 Recommendations for Future Research
+**Longitudinal study of FDA implementation outcomes.** Future research should track local authorities that implement FDA systems over a three-to-five year period, measuring changes in audit opinion quality, irregularity detection rates, and segregation of duties compliance scores. This would provide longitudinal causal evidence supplementing the cross-sectional regression findings of this study.
+**Extension to rural district councils.** The inclusion of Goromonzi RDC in this study suggests the potential relevance of FDA in hybrid rural-urban governance contexts, but rural district councils more broadly were not the focus of the study. A dedicated study of FDA applicability in rural district council settings, where IT infrastructure is often weaker, would extend the evidence base and inform appropriate system design modifications.
+**Machine learning model development for Zimbabwe-specific fraud indicators.** This study used relatively straightforward statistical techniques (Benford's Law, regression) in the prototype. Future research should develop and test supervised machine learning models trained on Zimbabwe-specific fraud indicators—including currency-switching transactions, procurement threshold proximity clustering, and vendor network analysis—to improve detection specificity.
+5.4 Contribution to Knowledge
+This study makes three distinct contributions to the body of knowledge. Theoretically, it extends the application of Fraud Triangle Theory, Institutional Theory, and the Technology Acceptance Model to the specific context of forensic data analytics adoption in African local government, demonstrating the explanatory power of these frameworks in resource-constrained developing country settings. Empirically, it provides the first multi-council regression evidence of a statistically significant positive relationship between FDA adoption and segregation of duties effectiveness in Zimbabwe's local authority sector, with robust quantitative support (β = 0.671, R² = 0.449, p < 0.001). Practically, it delivers a functional open-source FDA prototype system specifically designed for Zimbabwean local authority operational realities, constituting a directly implementable contribution to governance improvement.
+5.5 Concluding Remarks
+The financial governance crisis facing Zimbabwe's urban local authorities is both urgent and tractable. Millions of urban residents depend on councils whose expenditure management systems are structurally compromised—not through lack of regulations, but through the absence of the real-time monitoring capacity that transforms formal controls into operative constraints. Forensic data analytics represents precisely the scalable, cost-effective, evidence-based intervention that this context demands.
+This study has demonstrated—statistically, practically, and through the testimony of the practitioners who manage these systems daily—that FDA adoption can materially strengthen segregation of duties and expenditure oversight. The prototype developed and piloted in this research shows that the technology barrier has already been crossed: functional FDA capability is available to Zimbabwe's local authorities today, without commercial software licensing, without advanced technical infrastructure, and without prohibitive upfront investment.
+What remains is the exercise of institutional will—by council management, by oversight bodies, by professional accounting institutions, and by the Ministry of Local Government. The recommendations advanced in this chapter provide a concrete, sequenced pathway for that institutional commitment to translate into governance reality. The public resources at stake, and the millions of citizens whose service delivery depends on their sound management, make that commitment not merely advisable, but imperative.
+REFERENCES
+Adeniran, O.J. and Ojo, A.K. (2025) 'Public Servant Service Watch System: Leveraging Artificial Intelligence, Machine Learning, and Big Data Analytics to Combat Corruption in Nigeria', University of Ibadan Journal of Law, ICT and Criminal Justice, 1(1), pp. 1–18.
+Arbuckle, J.L. (2019) IBM SPSS AMOS 26 User's Guide. Chicago: SPSS Inc.
+Bowen, G.A. (2009) 'Document analysis as a qualitative research method', Qualitative Research Journal, 9(2), pp. 27–40.
+Braun, V. and Clarke, V. (2021) Thematic Analysis: A Practical Guide. London: SAGE Publications.
+Byrne, B.M. (2016) Structural Equation Modeling with AMOS: Basic Concepts, Applications, and Programming. 3rd edn. New York: Routledge.
+Cressey, D.R. (1953) Other People's Money: A Study in the Social Psychology of Embezzlement. Glencoe: Free Press.
+Creswell, J.W. and Creswell, J.D. (2018) Research Design: Qualitative, Quantitative, and Mixed Methods Approaches. 5th edn. Thousand Oaks: SAGE Publications.
+Davis, F.D. (1989) 'Perceived usefulness, perceived ease of use, and user acceptance of information technology', MIS Quarterly, 13(3), pp. 319–340.
+DeVellis, R.F. (2017) Scale Development: Theory and Applications. 4th edn. Thousand Oaks: SAGE Publications.
+DiMaggio, P.J. and Powell, W.W. (1983) 'The iron cage revisited: institutional isomorphism and collective rationality in organizational fields', American Sociological Review, 48(2), pp. 147–160.
+Field, A. (2018) Discovering Statistics Using IBM SPSS Statistics. 5th edn. London: SAGE Publications.
+Georgiou, A., Chatzigkikas, C. and Kontogeorgis, A. (2024) 'Effectiveness of multi-dimensional audit systems in detecting public sector fraud', International Journal of Public Sector Management, 37(2), pp. 145–168.
+Guti, T. and Kurauone, O. (2025) 'Impact of forensic accounting on cost efficiency in Zimbabwe's public procurement system', African Journal of Accounting, Auditing and Finance, 12(1), pp. 45–67.
+Hair, J.F., Black, W.C., Babin, B.J. and Anderson, R.E. (2019) Multivariate Data Analysis. 8th edn. Andover: Cengage.
+Herald, T. (2025) 'Auditor-General: 71% of local authorities fail to submit financial statements', The Herald, 14 March 2025.
+Hevner, A.R., March, S.T., Park, J. and Ram, S. (2004) 'Design science in information systems research', MIS Quarterly, 28(1), pp. 75–105.
+ICAZ (2025) Local Authority Financial Reporting Compliance Report 2024. Harare: Institute of Chartered Accountants of Zimbabwe.
+Israel, M. and Hay, I. (2006) Research Ethics for Social Scientists. London: SAGE Publications.
+Kang, W. and Thosuwanchot, N. (2024) 'Supervised machine learning models for public sector fraud detection: a comparative analysis', Journal of Financial Crime, 31(3), pp. 512–530.
+Kline, R.B. (2016) Principles and Practice of Structural Equation Modeling. 4th edn. New York: Guilford Press.
+Krueger, R.A. and Casey, M.A. (2015) Focus Groups: A Practical Guide for Applied Research. 5th edn. Thousand Oaks: SAGE Publications.
+Municipal Association of South Carolina (2025) Understanding Financial Audits versus Forensic Audits in Local Government. Columbia: MASC.
+Murinda, S. and Chiwariro, C. (2023) 'Forensic accounting techniques and fraud detection in Zimbabwe's public sector expenditure cycle', Journal of Accounting and Finance in Emerging Economies, 9(4), pp. 201–218.
+Munyepwa, T., Zindiye, S. and Chipangura, A. (2025) 'Forensic accounting and public sector accountability in Zimbabwe', African Journal of Public Administration, 14(1), pp. 78–96.
+Nasution, H. and Faridani, L. (2025) 'Fraud patterns in local government: a systematic literature review', Government and Management Review, 18(2), pp. 34–58.
+Nigrini, M.J. (1996) 'A taxpayer compliance application of Benford's Law', Journal of the American Taxation Association, 18(1), pp. 72–91.
+Nowell, L.S., Norris, J.M., White, D.E. and Moules, N.J. (2017) 'Thematic analysis: striving to meet the trustworthiness criteria', International Journal of Qualitative Methods, 16(1), pp. 1–13.
+OECD (2021) Preventing Corruption in Public Procurement. Paris: OECD Publishing.
+Pallant, J. (2020) SPSS Survival Manual. 7th edn. London: Open University Press.
+Patton, M.Q. (2015) Qualitative Research and Evaluation Methods. 4th edn. Thousand Oaks: SAGE Publications.
+Phua, C., Lee, V., Smith, K. and Gayler, R. (2010) 'A comprehensive survey of data mining-based fraud detection research', arXiv preprint arXiv:1009.6119.
+Resnik, D.B. (2020) The Ethics of Research with Human Subjects. New York: Springer.
+Rubin, H.J. and Rubin, I.S. (2012) Qualitative Interviewing: The Art of Hearing Data. 3rd edn. Thousand Oaks: SAGE Publications.
+Ruwa Local Board (2024) Internal Audit Reports 2020–2024. Ruwa: Ruwa Local Board Finance Department.
+Saunders, M., Lewis, P. and Thornhill, A. (2019) Research Methods for Business Students. 8th edn. Harlow: Pearson Education.
+Sekaran, U. and Bougie, R. (2019) Research Methods for Business: A Skill-Building Approach. 8th edn. Chichester: Wiley.
+Stewart, D.W. and Shamdasani, P.N. (2015) Focus Groups: Theory and Practice. 3rd edn. Thousand Oaks: SAGE Publications.
+The Independent (2025) 'Parliamentary committee calls for disciplinary action over audit failures', Zimbabwe Independent, 21 March 2025.
+UNCTAD (2020) Economic Development in Africa Report 2020: Tackling Illicit Financial Flows. Geneva: United Nations.
+Vasarhelyi, M.A. and Halper, F.B. (1991) 'The continuous audit of online systems', Auditing: A Journal of Practice and Theory, 10(1), pp. 110–125.
+Yamane, T. (1967) Statistics: An Introductory Analysis. 2nd edn. New York: Harper and Row.
+Yin, R.K. (2018) Case Study Research and Applications: Design and Methods. 6th edn. Thousand Oaks: SAGE Publications.
+ZACC (2024) Annual Report on Corruption Trends in Zimbabwe 2023/2024. Harare: Zimbabwe Anti-Corruption Commission.

@@ -1,0 +1,4 @@
+com\forensicplatform\reports\ReportController.class
+com\forensicplatform\reports\ReportGenerationService.class
+com\forensicplatform\reports\GenerateReportRequest.class
+com\forensicplatform\reports\JasperReportApplication.class

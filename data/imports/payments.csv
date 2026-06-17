@@ -1,0 +1,111 @@
+PaymentNumber,InvoiceNumber,Amount,PaymentDate,VendorName,Description,Department,InitiatedBy,ApprovedBy,Currency
+PAY-ZW-00001,INV-ZW-00001,98577.97,2024-10-07,Westgate Bulk Procurement Agency,Medical consumables,Housing,tapiwa_marufu,nothando_mushonga,USD
+PAY-ZW-00002,INV-ZW-00002,6264.74,2024-05-02,Borrowdale Trading Company,ICT equipment,Infrastructure,priscilla_ncube,nothando_marufu,USD
+PAY-ZW-00003,INV-ZW-00003,20836.49,2024-05-19,Mashonaland Consulting Group,ICT equipment,Audit,tatenda_sithole,nyasha_mutasa,ZiG
+PAY-ZW-00004,INV-ZW-00004,79591.73,2025-01-02,Midlands Medical Supplies,Water pipe fittings,Treasury,samuel_zulu,makanaka_ndlovu,USD
+PAY-ZW-00005,INV-ZW-00005,65106.27,2024-12-21,Harare Bulk Procurement Agency,Building materials,Social Services,sipho_chiwenga,thandeka_mazuru,USD
+PAY-ZW-00006,INV-ZW-00006,72657.9,2024-02-08,Norton Trading Company,Consultancy fees,Procurement,munashe_chikwanha,tawananyasha_nyathi,ZiG
+PAY-ZW-00007,INV-ZW-00007,71793.46,2025-02-08,Highfield IT Solutions,Security services,Parks & Recreation,takudzwa_mapfumo,chiedza_chirwa,ZiG
+PAY-ZW-00008,INV-ZW-00008,52182.7,2025-05-26,Eastview Road Maintenance Services,Cleaning materials,Housing,thulani_mpofu,mitchell_zvobgo,USD
+PAY-ZW-00009,INV-ZW-00009,105956.4,2024-10-23,Midlands Office Solutions,Medical consumables,Water & Sanitation,tendai_moyo_sod,tendai_moyo_sod,USD
+PAY-ZW-00010,INV-ZW-00010,50670.96,2025-08-13,Ruwa Stationery Supplies,Cleaning materials,Water & Sanitation,tendai_moyo_sod,tendai_moyo_sod,USD
+PAY-ZW-00011,INV-ZW-00011,80960.64,2025-03-22,Greendale Security Services,Medical consumables,Parks & Recreation,tendai_moyo_sod,tendai_moyo_sod,USD
+PAY-ZW-00012,INV-ZW-00012,33924.48,2025-04-15,Midlands Road Maintenance Services,Water pipe fittings,Administration,tendai_moyo_sod,tendai_moyo_sod,ZiG
+PAY-ZW-00013,INV-ZW-00013,23166.69,2025-11-12,Norton Trading Company,Stationery,Public Works,tendai_moyo_sod,tendai_moyo_sod,ZiG
+PAY-ZW-00014,INV-ZW-00014,91102.69,2025-11-14,Highfield Road Maintenance Services,ICT equipment,Water & Sanitation,tendai_moyo_sod,tendai_moyo_sod,USD
+PAY-ZW-00015,INV-ZW-00015,31428.24,2024-11-08,Ruwa Road Maintenance Services,Road maintenance,Treasury,tendai_moyo_sod,tendai_moyo_sod,USD
+PAY-ZW-00016,INV-ZW-00016,98419.13,2025-06-02,Highfield IT Solutions,Medical consumables,Public Works,tendai_moyo_sod,tendai_moyo_sod,USD
+PAY-ZW-00017,INV-ZW-DUP-2026,12500.0,2025-07-02,Norton Trading Company,Goods and services,Audit,proc_clerk1,proc_mgr1,USD
+PAY-ZW-00018,INV-ZW-DUP-2026,12500.0,2025-11-14,Ruwa Civil Supplies (Pvt) Ltd,Stationery,Administration,proc_clerk1,proc_mgr1,USD
+PAY-ZW-00019,INV-ZW-00019,22312.49,2024-08-10,Seke Catering Services,Consultancy fees,Payroll,makanaka_mufandaedza,takudzwa_ndlovu,USD
+PAY-ZW-00020,INV-ZW-00020,114146.74,2025-12-12,Harare Medical Supplies,ICT equipment,ICT,panashe_chikwanha,mitchell_mazuru,USD
+PAY-ZW-00021,INV-ZW-00021,106409.6,2024-07-10,Midlands Stationery Supplies,Stationery,Audit,nothando_marufu,tsitsi_mlilo,ZiG
+PAY-ZW-00022,INV-ZW-00022,53213.56,2024-04-24,Mbare Catering Services,Building materials,Finance,john_chidzonga,kudzai_mawere,USD
+PAY-ZW-00023,INV-ZW-00023,7849.42,2024-05-22,Avondale Fleet Hire,Office supplies,Parks & Recreation,david_gumbo,netsai_mapfumo,ZiG
+PAY-ZW-00024,INV-ZW-00024,54051.08,2025-03-04,Borrowdale Trading Company,Road maintenance,Water & Sanitation,anesu_charamba,anesu_mudzviti,ZiG
+PAY-ZW-00025,INV-ZW-00025,9193.52,2024-07-20,Matabeleland Fleet Hire,Civil works,Payroll,rutendo_chikomba,sipho_ncube,USD
+PAY-ZW-00026,INV-ZW-00026,101105.39,2025-09-25,Eastview Trading Company,School furniture,Water & Sanitation,tanaka_mudzviti,sipho_zvobgo,USD
+PAY-ZW-00027,INV-ZW-00027,43490.17,2024-11-07,Mbare Bulk Procurement Agency,Consultancy fees,Health,themba_moyo,farai_mavhima,USD
+PAY-ZW-00028,INV-ZW-00028,4390.06,2025-07-15,Marondera Infrastructure Contractors,Agricultural inputs,Legal,samuel_mushayavanhu,tinashe_mawere,USD
+PAY-ZW-00029,INV-ZW-00029,26530.4,2024-11-06,Chitungwiza Bulk Procurement Agency,Goods and services,Education,peter_chidzonga,tafadzwa_mhlanga,USD
+PAY-ZW-00030,INV-ZW-00030,68637.41,2024-04-12,Masvingo Building Materials,Fuel and lubricants,Housing,farai_mudzviti,anesu_chigwida,USD
+PAY-ZW-00031,INV-ZW-00031,14008.42,2024-12-22,Norton Security Services,Goods and services,Payroll,mthokozisi_sibanda,paidamoyo_mudzviti,ZiG
+PAY-ZW-00032,INV-ZW-00032,87179.23,2024-03-29,Eastview Fleet Hire,Agricultural inputs,ICT,takudzwa_nyathi,farai_mavhima,USD
+PAY-ZW-00033,INV-ZW-00033,114679.83,2024-06-21,Eastview Infrastructure Contractors,School furniture,Social Services,kudzai_mapfumo,priscilla_gumbo,USD
+PAY-ZW-00034,INV-ZW-00034,94137.59,2025-04-02,Ruwa Electrical Contractors,Cleaning materials,ICT,rudo_mangwende,bongani_mufandaedza,USD
+PAY-ZW-00035,INV-ZW-00035,69101.35,2024-09-26,Westgate General Merchants,Cleaning materials,Audit,michael_khumalo,bongani_mavhima,USD
+PAY-ZW-00036,INV-ZW-00036,117874.0,2024-06-17,Mbare Bulk Procurement Agency,Medical consumables,Audit,tariro_ndlovu,jabulani_mavhima,USD
+PAY-ZW-00037,INV-ZW-00037,51183.25,2025-03-24,Norton Fleet Hire,Medical consumables,Treasury,farai_chirwa,panashe_mushonga,USD
+PAY-ZW-00038,INV-ZW-00038,19402.53,2025-03-29,Marondera Electrical Contractors,Civil works,Audit,patience_charamba,nomathemba_chiwenga,ZiG
+PAY-ZW-00039,INV-ZW-00039,90368.9,2024-04-12,Harare Bulk Procurement Agency,School furniture,Payroll,anesu_gumbo,brian_ndlovu,USD
+PAY-ZW-00040,INV-ZW-00040,109938.22,2024-08-29,Bulawayo Electrical Contractors,Fuel and lubricants,Parks & Recreation,david_gumbo,paidamoyo_mudzviti,USD
+PAY-ZW-00041,INV-ZW-00041,4736.58,2024-02-08,Westgate IT Solutions,Building materials,Parks & Recreation,farai_gumbo,priscilla_chidzonga,USD
+PAY-ZW-00042,INV-ZW-00042,61193.86,2024-11-10,Midlands Medical Supplies,Cleaning materials,Infrastructure,takudzwa_chikomba,patience_sibanda,USD
+PAY-ZW-00043,INV-ZW-00043,6067.04,2024-04-12,Eastview Plumbing & Hardware,Goods and services,Housing,panashe_khumalo,farai_mukamuri,USD
+PAY-ZW-00044,INV-ZW-00044,118036.09,2024-10-01,Norton IT Solutions,Security services,Revenue,nothando_chidzonga,patience_khumalo,ZiG
+PAY-ZW-00045,INV-ZW-00045,19849.32,2025-03-14,Goromonzi IT Solutions,Building materials,Social Services,michael_chikomba,grace_chidzonga,USD
+PAY-ZW-00046,INV-ZW-00046,42693.72,2024-09-30,Westgate Security Services,ICT equipment,Health,david_chigwida,panashe_mutasa,USD
+PAY-ZW-00047,INV-ZW-00047,104743.95,2024-11-15,Harare Medical Supplies,Goods and services,Infrastructure,panashe_mangwende,rumbidzai_ndlovu,USD
+PAY-ZW-00048,INV-ZW-00048,114060.15,2024-07-06,Avondale Fleet Hire,Road maintenance,Education,chipo_mapfumo,netsai_chingono,USD
+PAY-ZW-00049,INV-ZW-00049,118986.41,2024-11-29,Marondera Infrastructure Contractors,Fuel and lubricants,Education,sipho_mazuru,grace_zulu,USD
+PAY-ZW-00050,INV-ZW-00050,80944.1,2025-05-20,Mashonaland Infrastructure Contractors,ICT equipment,Legal,paul_dube,patience_mavhima,ZiG
+PAY-ZW-00051,INV-ZW-00051,16064.0,2024-03-06,Westgate Bulk Procurement Agency,School furniture,Infrastructure,anesu_mlilo,priscilla_khumalo,USD
+PAY-ZW-00052,INV-ZW-00052,66645.29,2025-10-29,Epworth IT Solutions,Stationery,Social Services,simbarashe_chirwa,grace_mapfumo,USD
+PAY-ZW-00053,INV-ZW-00053,94920.96,2024-06-21,Borrowdale Trading Company,Medical consumables,Education,tariro_mufandaedza,john_chikomba,ZiG
+PAY-ZW-00054,INV-ZW-00054,118484.91,2025-01-19,Masvingo Medical Supplies,Fuel and lubricants,Audit,joseph_chiwenga,tanaka_khumalo,USD
+PAY-ZW-00055,INV-ZW-00055,21017.24,2024-02-18,Chitungwiza Bulk Procurement Agency,Office supplies,Health,paidamoyo_gumbo,paidamoyo_mhlanga,USD
+PAY-ZW-00056,INV-ZW-00056,95141.64,2024-05-03,Chitungwiza Civil Supplies (Pvt) Ltd,Office supplies,Health,tapiwa_mudzviti,elizabeth_mudzviti,USD
+PAY-ZW-00057,INV-ZW-00057,114170.09,2025-07-16,Norton IT Solutions,Agricultural inputs,Water & Sanitation,chenai_nyathi,tawananyasha_mazarura,USD
+PAY-ZW-00058,INV-ZW-00058,39449.57,2025-12-18,Eastview Electrical Contractors,Road maintenance,Health,chipo_nyathi,tsitsi_zulu,USD
+PAY-ZW-00059,INV-ZW-00059,49756.19,2024-04-25,Goromonzi IT Solutions,School furniture,Finance,nothando_khumalo,bongani_sithole,USD
+PAY-ZW-00060,INV-ZW-00060,107368.12,2024-11-24,Ruwa Stationery Supplies,Building materials,Health,mitchell_gumbo,tatenda_chingono,USD
+PAY-ZW-00061,INV-ZW-00061,12818.18,2025-11-25,Greendale Security Services,School furniture,Administration,paul_mpofu,rumbidzai_mushayavanhu,USD
+PAY-ZW-00062,INV-ZW-00062,75377.18,2025-07-19,Seke Building Materials,Civil works,Audit,priscilla_mavhima,jabulani_mutasa,ZiG
+PAY-ZW-00063,INV-ZW-00063,93370.23,2025-06-17,Harare General Merchants,Medical consumables,Administration,rutendo_ndlovu,sabelo_chikomba,USD
+PAY-ZW-00064,INV-ZW-00064,37563.57,2025-08-27,Highfield Building Materials,Civil works,Procurement,sabelo_mutasa,jabulani_ncube,ZiG
+PAY-ZW-00065,INV-ZW-00065,98594.96,2024-03-10,Eastview Trading Company,Goods and services,Administration,takudzwa_chikomba,tafadzwa_khumalo,USD
+PAY-ZW-00066,INV-ZW-00066,86811.57,2024-10-17,Masvingo Office Solutions,Water pipe fittings,Revenue,thulani_mutasa,thandeka_ndlovu,USD
+PAY-ZW-00067,INV-ZW-00067,8526.89,2024-02-02,Marondera Agricultural Inputs,Goods and services,Finance,tatenda_mapfumo,tapiwa_zulu,USD
+PAY-ZW-00068,INV-ZW-00068,48448.93,2024-10-28,Marondera Infrastructure Contractors,School furniture,Finance,rutendo_zulu,tendai_chiwenga,ZiG
+PAY-ZW-00069,INV-ZW-00069,12644.84,2024-10-19,Mbare Road Maintenance Services,Building materials,Parks & Recreation,kudzai_mhlanga,thulani_mudzviti,USD
+PAY-ZW-00070,INV-ZW-00070,28341.88,2024-08-24,Westgate Consulting Group,Goods and services,Health,tariro_mapfumo,nyasha_dube,USD
+PAY-ZW-00071,INV-ZW-00071,102828.09,2025-07-20,Mashonaland Infrastructure Contractors,Goods and services,Procurement,tapiwa_mazuru,farai_chidzonga,USD
+PAY-ZW-00072,INV-ZW-00072,26499.2,2025-12-07,Seke Building Materials,Consultancy fees,Education,mthokozisi_ncube,tendai_ncube,ZiG
+PAY-ZW-00073,INV-ZW-00073,20903.95,2025-04-24,Highfield IT Solutions,School furniture,Finance,chiedza_sithole,michael_mazarura,USD
+PAY-ZW-00074,INV-ZW-00074,68555.83,2024-05-24,Seke Catering Services,Road maintenance,Public Works,chenai_chikwanha,paul_chiwenga,USD
+PAY-ZW-00075,INV-ZW-00075,77636.61,2025-12-07,Ruwa Civil Supplies (Pvt) Ltd,Goods and services,Treasury,nyasha_chingono,rutendo_chirwa,USD
+PAY-ZW-00076,INV-ZW-00076,72551.66,2025-03-09,Norton Bulk Procurement Agency,Security services,Water & Sanitation,jabulani_mukamuri,rumbidzai_sibanda,ZiG
+PAY-ZW-00077,INV-ZW-00077,26292.97,2024-04-30,Masvingo Office Solutions,Stationery,Legal,michael_chirwa,mthokozisi_mapfumo,ZiG
+PAY-ZW-00078,INV-ZW-00078,84428.99,2025-11-19,Epworth IT Solutions,Consultancy fees,Human Resources,sipho_tshuma,jabulani_ncube,ZiG
+PAY-ZW-00079,INV-ZW-00079,110758.13,2024-09-06,Eastview General Merchants,Office supplies,Audit,simbarashe_sibanda,nothando_zvobgo,ZiG
+PAY-ZW-00080,INV-ZW-00080,118183.01,2025-01-09,Mbare Catering Services,Medical consumables,Finance,farai_dube,farai_mushayavanhu,USD
+PAY-ZW-00081,INV-ZW-00081,33358.01,2025-01-12,Eastview General Merchants,Water pipe fittings,Finance,munashe_nyathi,nyasha_mangwende,ZiG
+PAY-ZW-00082,INV-ZW-00082,24140.39,2025-03-31,Avondale Plumbing & Hardware,Water pipe fittings,Health,thulani_chirwa,rutendo_ndlovu,USD
+PAY-ZW-00083,INV-ZW-00083,61923.79,2024-08-08,Mbare General Merchants,Cleaning materials,Infrastructure,tariro_mazarura,rumbidzai_chirwa,USD
+PAY-ZW-00084,INV-ZW-00084,117316.65,2024-10-05,Midlands Office Solutions,Office supplies,Education,farai_mudzviti,tariro_ncube,USD
+PAY-ZW-00085,INV-ZW-00085,113955.52,2024-12-14,Westgate Trading Company,Building materials,Revenue,anesu_dube,chenai_mapfumo,USD
+PAY-ZW-00086,INV-ZW-00086,52154.19,2024-10-24,Seke Catering Services,Cleaning materials,Parks & Recreation,nyasha_mawere,sibongile_nyathi,USD
+PAY-ZW-00087,INV-ZW-00087,7049.68,2024-08-01,Mbare Plumbing & Hardware,ICT equipment,Parks & Recreation,tatenda_chingono,paul_mpofu,ZiG
+PAY-ZW-00088,INV-ZW-00088,41038.89,2024-01-07,Westgate General Merchants,Cleaning materials,Parks & Recreation,nyasha_mawere,tariro_chikwanha,USD
+PAY-ZW-00089,INV-ZW-00089,78259.11,2024-09-02,Goromonzi Building Materials,Water pipe fittings,Public Works,anesu_mazarura,zodwa_charamba,ZiG
+PAY-ZW-00090,INV-ZW-00090,16875.49,2025-07-18,Mbare Office Solutions,Building materials,Treasury,takudzwa_chingono,thandeka_nyathi,USD
+PAY-ZW-00091,INV-ZW-00091,98376.57,2024-05-16,Highfield Road Maintenance Services,Agricultural inputs,Public Works,tariro_tshuma,rumbidzai_sibanda,USD
+PAY-ZW-00092,INV-ZW-00092,104161.81,2025-03-01,Marondera IT Solutions,Consultancy fees,Education,priscilla_sibanda,tinashe_mukamuri,ZiG
+PAY-ZW-00093,INV-ZW-00093,28888.59,2024-03-18,Masvingo Stationery Supplies,Road maintenance,Finance,takudzwa_chikomba,tapiwa_chidzonga,USD
+PAY-ZW-00094,INV-ZW-00094,75042.23,2024-09-20,Masvingo Building Materials,Fuel and lubricants,Legal,nomathemba_mufandaedza,rutendo_chidzonga,USD
+PAY-ZW-00095,INV-ZW-00095,96687.14,2024-06-23,Marondera Infrastructure Contractors,Water pipe fittings,Public Works,samuel_khumalo,peter_gwatidzo,USD
+PAY-ZW-00096,INV-ZW-00096,117371.29,2025-06-09,Ruwa Medical Supplies,Civil works,Public Works,panashe_gumbo,kudzai_mapfumo,USD
+PAY-ZW-00097,INV-ZW-00097,41397.42,2025-09-21,Harare General Merchants,Cleaning materials,Education,zodwa_mutasa,tawananyasha_moyo,ZiG
+PAY-ZW-00098,INV-ZW-00098,110384.07,2024-12-23,Avondale Infrastructure Contractors,Road maintenance,Human Resources,nyasha_chikwanha,makanaka_marufu,USD
+PAY-ZW-00099,INV-ZW-00099,12442.97,2025-03-06,Mashonaland Road Maintenance Services,Stationery,Audit,rutendo_mukamuri,priscilla_mazarura,ZiG
+PAY-ZW-00100,INV-ZW-00100,92773.32,2024-09-19,Westgate General Merchants,Water pipe fittings,Human Resources,makanaka_zulu,farai_tshuma,USD
+PAY-ZW-00101,INV-ZW-00101,50576.09,2025-05-29,Matabeleland Trading Company,Stationery,Treasury,jabulani_zulu,kudzai_mazuru,ZiG
+PAY-ZW-00102,INV-ZW-00102,81055.96,2025-02-26,Masvingo Medical Supplies,ICT equipment,Water & Sanitation,blessing_nyathi,thandeka_mazarura,USD
+PAY-ZW-00103,INV-ZW-00103,86328.41,2025-08-29,Seke Fleet Hire,Medical consumables,Legal,peter_moyo,mitchell_mutasa,USD
+PAY-ZW-00104,INV-ZW-00104,67858.18,2024-11-12,Seke Fleet Hire,ICT equipment,Revenue,chenai_mapfumo,samuel_chikomba,ZiG
+PAY-ZW-00105,INV-ZW-00105,85106.55,2025-04-11,Marondera Agricultural Inputs,School furniture,Health,nomathemba_dube,chipo_chingono,ZiG
+PAY-ZW-00106,INV-ZW-00106,112993.04,2025-10-20,Eastview Road Maintenance Services,Water pipe fittings,Education,sipho_chingono,chiedza_mufandaedza,ZiG
+PAY-ZW-00107,INV-ZW-00107,15305.35,2025-06-24,Ruwa Stationery Supplies,Office supplies,Procurement,sibongile_mushayavanhu,elizabeth_chikwanha,ZiG
+PAY-ZW-00108,INV-ZW-00108,9738.18,2024-10-01,Ruwa Electrical Contractors,Goods and services,Procurement,takudzwa_chikwanha,peter_ncube,USD
+PAY-ZW-00109,INV-ZW-00109,108367.99,2024-05-31,Westgate Security Services,Consultancy fees,Audit,rutendo_mazarura,rudo_sibanda,USD
+PAY-ZW-00110,INV-ZW-00110,72401.61,2024-06-08,Harare Medical Supplies,Road maintenance,Procurement,rudo_mazarura,blessing_mushonga,USD

@@ -1,0 +1,111 @@
+OrderNumber,VendorName,Amount,OrderDate,Department,RequestedBy,ApprovedBy
+PO-ZW-00001,Ruwa Road Maintenance Services,9499.58,2024-05-15,Social Services,elizabeth_mpofu,elizabeth_khumalo
+PO-ZW-00002,Ruwa Road Maintenance Services,9339.81,2024-08-09,Public Works,priscilla_gwatidzo,zodwa_mapfumo
+PO-ZW-00003,Ruwa Road Maintenance Services,9590.65,2025-06-29,Administration,mitchell_chidzonga,rumbidzai_sibanda
+PO-ZW-00004,Ruwa Road Maintenance Services,9769.82,2025-01-03,Payroll,chiedza_marufu,paidamoyo_mapfumo
+PO-ZW-00005,Ruwa Road Maintenance Services,9749.65,2024-10-20,Parks & Recreation,nokuthula_zulu,tafadzwa_khumalo
+PO-ZW-00006,Ruwa Road Maintenance Services,9543.93,2024-03-13,Administration,jabulani_marufu,sabelo_chidzonga
+PO-ZW-00007,Ruwa Road Maintenance Services,9403.83,2025-10-09,Human Resources,tawananyasha_charamba,rumbidzai_sibanda
+PO-ZW-00008,Ruwa Road Maintenance Services,9863.25,2025-04-23,Water & Sanitation,patience_mazuru,sabelo_mazuru
+PO-ZW-00009,Ruwa Road Maintenance Services,9778.72,2025-11-08,Water & Sanitation,tsitsi_nyathi,rudo_mushonga
+PO-ZW-00010,Ruwa Road Maintenance Services,9491.24,2025-04-09,Audit,tendai_mazarura,makanaka_dube
+PO-ZW-00011,Ruwa Road Maintenance Services,9541.29,2025-12-13,Parks & Recreation,munashe_mazuru,tanaka_mufandaedza
+PO-ZW-00012,Ruwa Road Maintenance Services,9940.27,2025-11-20,ICT,mthokozisi_marufu,netsai_chikomba
+PO-ZW-00013,Ruwa Road Maintenance Services,9571.24,2024-01-11,Administration,sabelo_charamba,paidamoyo_mavhima
+PO-ZW-00014,Ruwa Road Maintenance Services,9519.22,2025-09-04,Social Services,chiedza_sibanda,chenai_zvobgo
+PO-ZW-00015,Ruwa Road Maintenance Services,9221.27,2025-03-03,Housing,nomathemba_chigwida,david_khumalo
+PO-ZW-00016,Ruwa Road Maintenance Services,9510.8,2025-11-25,Payroll,tendai_mudzviti,tariro_mapfumo
+PO-ZW-00017,Ruwa Road Maintenance Services,9673.56,2025-01-25,Treasury,vimbai_chikwanha,makanaka_mhlanga
+PO-ZW-00018,Ruwa Road Maintenance Services,9246.44,2025-07-29,Housing,thandeka_gumbo,farai_chigwida
+PO-ZW-00019,Masvingo Building Materials,68738.85,2024-02-04,Audit,thulani_chikomba,tawananyasha_mawere
+PO-ZW-00020,Chitungwiza Civil Supplies (Pvt) Ltd,62039.65,2025-09-23,Procurement,nothando_chikwanha,simbarashe_moyo
+PO-ZW-00021,Goromonzi IT Solutions,48859.58,2025-09-04,Procurement,paul_chidzonga,makanaka_ndlovu
+PO-ZW-00022,Mashonaland Civil Supplies (Pvt) Ltd,64646.16,2024-05-10,Infrastructure,tinashe_moyo,nothando_ndlovu
+PO-ZW-00023,Epworth Civil Supplies (Pvt) Ltd,78359.33,2025-03-10,Human Resources,sabelo_zulu,sabelo_gwatidzo
+PO-ZW-00024,Mbare Office Solutions,16811.79,2025-05-25,Education,thandeka_zulu,chipo_mapfumo
+PO-ZW-00025,Avondale Catering Services,72827.09,2024-08-10,Human Resources,brian_zvobgo,peter_mangwende
+PO-ZW-00026,Mashonaland Bulk Procurement Agency,79522.82,2025-01-29,Health,rutendo_mukamuri,tinashe_mukamuri
+PO-ZW-00027,Chitungwiza Security Services,59772.91,2025-03-26,Infrastructure,tawananyasha_marufu,patience_mushonga
+PO-ZW-00028,Seke General Merchants,32403.08,2024-08-09,Water & Sanitation,john_mushonga,chiedza_mangwende
+PO-ZW-00029,Goromonzi Civil Supplies (Pvt) Ltd,12369.52,2024-12-25,Finance,blessing_mutasa,nomathemba_mazarura
+PO-ZW-00030,Chitungwiza Stationery Supplies,18799.42,2024-06-21,Water & Sanitation,brian_khumalo,elizabeth_chingono
+PO-ZW-00031,Harare Bulk Procurement Agency,36119.96,2025-08-27,Revenue,tinashe_marufu,mitchell_chikwanha
+PO-ZW-00032,Westgate Trading Company,16999.39,2024-05-01,Infrastructure,blessing_mazarura,rutendo_chidzonga
+PO-ZW-00033,Seke Catering Services,56910.4,2025-11-17,Finance,kudzai_tshuma,nyasha_gumbo
+PO-ZW-00034,Avondale Infrastructure Contractors,25846.19,2024-12-10,Payroll,netsai_sithole,nothando_mazarura
+PO-ZW-00035,Midlands Office Solutions,40548.16,2025-05-14,Audit,priscilla_charamba,tanaka_mushonga
+PO-ZW-00036,Westgate Catering Services,37224.65,2024-02-05,Audit,grace_chingono,elizabeth_mavhima
+PO-ZW-00037,Ruwa Civil Supplies (Pvt) Ltd,84745.29,2024-03-13,Housing,brian_mushonga,tsitsi_mushonga
+PO-ZW-00038,Chitungwiza Bulk Procurement Agency,70596.2,2025-08-09,Administration,anesu_tshuma,michael_chikomba
+PO-ZW-00039,Westgate Consulting Group,63157.12,2024-02-17,Payroll,rudo_zvobgo,jabulani_chirwa
+PO-ZW-00040,Mbare Catering Services,10857.52,2024-10-18,Public Works,nomathemba_mpofu,tendai_mpofu
+PO-ZW-00041,Chitungwiza Stationery Supplies,21152.92,2025-01-16,Treasury,anesu_sibanda,tafadzwa_ndlovu
+PO-ZW-00042,Chitungwiza Fleet Hire,71010.32,2025-04-20,Housing,sibongile_mutasa,mthokozisi_nyathi
+PO-ZW-00043,Mutare Medical Supplies,78215.44,2024-01-16,Audit,brian_dube,simbarashe_mazarura
+PO-ZW-00044,Chitungwiza Fleet Hire,76839.56,2024-10-19,Legal,tafadzwa_mhlanga,netsai_mutasa
+PO-ZW-00045,Eastview IT Solutions,84391.54,2025-05-14,Infrastructure,vimbai_chigwida,sabelo_khumalo
+PO-ZW-00046,Harare General Merchants,57226.34,2024-12-25,Social Services,paidamoyo_mazarura,joseph_sibanda
+PO-ZW-00047,Manicaland IT Solutions,71745.55,2025-07-17,Administration,themba_mufandaedza,sabelo_dube
+PO-ZW-00048,Ruwa Medical Supplies,51795.45,2024-09-12,ICT,brian_mhlanga,blessing_mazuru
+PO-ZW-00049,Epworth Civil Supplies (Pvt) Ltd,20496.5,2025-10-20,Audit,netsai_mazarura,john_mangwende
+PO-ZW-00050,Masvingo Medical Supplies,36192.6,2024-11-30,Administration,paidamoyo_zulu,rutendo_zvobgo
+PO-ZW-00051,Harare Medical Supplies,76692.54,2025-06-04,Payroll,tendai_nyathi,thulani_chirwa
+PO-ZW-00052,Goromonzi Rural Supplies,62600.01,2025-01-13,Education,tsitsi_gwatidzo,vimbai_chingono
+PO-ZW-00053,Matabeleland Trading Company,28685.53,2025-06-30,Infrastructure,rutendo_sithole,peter_chingono
+PO-ZW-00054,Norton Bulk Procurement Agency,68558.23,2025-03-07,Legal,grace_mukamuri,tafadzwa_ndlovu
+PO-ZW-00055,Midlands General Merchants,8020.06,2025-01-15,Administration,nothando_tshuma,rudo_mawere
+PO-ZW-00056,Matabeleland Medical Supplies,35926.69,2025-01-30,Administration,themba_chikomba,zodwa_mpofu
+PO-ZW-00057,Ruwa Electrical Contractors,18719.19,2024-03-17,Procurement,mitchell_chikwanha,rutendo_mazuru
+PO-ZW-00058,Avondale Infrastructure Contractors,24145.74,2025-04-06,Payroll,tawananyasha_mapfumo,panashe_mushayavanhu
+PO-ZW-00059,Marondera Infrastructure Contractors,35069.98,2025-08-03,Human Resources,brian_chikomba,tendai_mhlanga
+PO-ZW-00060,Gweru Fleet Hire (Pvt) Ltd,44745.77,2024-03-10,Finance,david_mazuru,themba_mavhima
+PO-ZW-00061,Mashonaland Bulk Procurement Agency,52700.17,2024-11-17,Public Works,anesu_mazuru,tatenda_chirwa
+PO-ZW-00062,Ruwa Medical Supplies,58674.71,2025-01-04,Payroll,rutendo_charamba,john_mpofu
+PO-ZW-00063,Bulawayo Electrical Contractors,62327.81,2024-12-24,ICT,netsai_mangwende,nomathemba_mpofu
+PO-ZW-00064,Highfield Electrical Contractors,81761.37,2024-10-13,Infrastructure,priscilla_mapfumo,rumbidzai_mushonga
+PO-ZW-00065,Masvingo Building Materials,73823.82,2024-01-14,Treasury,blessing_mufandaedza,michael_chirwa
+PO-ZW-00066,Westgate General Merchants,11953.03,2024-12-06,Legal,david_mushayavanhu,rudo_marufu
+PO-ZW-00067,Epworth Civil Supplies (Pvt) Ltd,40238.81,2025-09-21,ICT,samuel_mangwende,nomathemba_mutasa
+PO-ZW-00068,Mbare Road Maintenance Services,44513.65,2025-05-20,Water & Sanitation,sibongile_mavhima,sipho_mazarura
+PO-ZW-00069,Masvingo Office Solutions,57066.51,2025-05-16,Audit,mthokozisi_zvobgo,nomathemba_mlilo
+PO-ZW-00070,Avondale Infrastructure Contractors,29597.32,2025-03-15,Payroll,tendai_tshuma,tsitsi_mushonga
+PO-ZW-00071,Midlands Office Solutions,77616.92,2025-11-11,Treasury,priscilla_mawere,nothando_dube
+PO-ZW-00072,Norton Stationery Supplies,61831.88,2025-05-29,Social Services,tariro_chiwenga,brian_charamba
+PO-ZW-00073,Harare Medical Supplies,66334.47,2025-06-15,Human Resources,mitchell_mutasa,nothando_mangwende
+PO-ZW-00074,Norton Bulk Procurement Agency,76453.61,2024-07-23,Education,makanaka_chirwa,farai_chiwenga
+PO-ZW-00075,Ruwa Road Maintenance Services,7192.4,2024-03-29,Finance,tawananyasha_marufu,michael_khumalo
+PO-ZW-00076,Borrowdale Trading Company,65470.03,2025-04-12,Finance,tariro_sibanda,tapiwa_gwatidzo
+PO-ZW-00077,Norton Trading Company,69509.19,2025-04-23,Legal,sibongile_nyathi,priscilla_mhlanga
+PO-ZW-00078,Norton Trading Company,50373.94,2024-01-31,Social Services,simbarashe_mapfumo,thulani_mazarura
+PO-ZW-00079,Eastview Electrical Contractors,19118.41,2025-06-27,ICT,panashe_khumalo,tawananyasha_chikwanha
+PO-ZW-00080,Avondale Catering Services,27542.47,2024-05-06,Health,elizabeth_chirwa,tanaka_sithole
+PO-ZW-00081,Highfield IT Solutions,28377.98,2024-08-01,Water & Sanitation,nothando_mufandaedza,tawananyasha_chiwenga
+PO-ZW-00082,Midlands General Merchants,41470.79,2025-12-14,Parks & Recreation,chiedza_mudzviti,brian_mhlanga
+PO-ZW-00083,Westgate IT Solutions,12782.37,2024-04-03,Treasury,tinashe_chirwa,tsitsi_khumalo
+PO-ZW-00084,Avondale Infrastructure Contractors,41314.55,2024-08-19,Procurement,blessing_mangwende,rutendo_mavhima
+PO-ZW-00085,Eastview General Merchants,19870.98,2024-02-10,Payroll,sipho_mawere,rutendo_gumbo
+PO-ZW-00086,Matabeleland Medical Supplies,27105.43,2024-07-29,Public Works,michael_mpofu,chiedza_mukamuri
+PO-ZW-00087,Westgate General Merchants,49506.08,2025-06-08,Administration,john_mukamuri,sibongile_ncube
+PO-ZW-00088,Seke General Merchants,52867.12,2024-12-07,Infrastructure,samuel_mudzviti,paidamoyo_mushonga
+PO-ZW-00089,Borrowdale Road Maintenance Services,66771.66,2025-07-03,Infrastructure,netsai_charamba,tinashe_mudzviti
+PO-ZW-00090,Mbare Bulk Procurement Agency,31657.51,2024-06-02,Water & Sanitation,rudo_mhlanga,jabulani_zulu
+PO-ZW-00091,Seke Catering Services,75739.18,2024-03-21,Audit,david_mapfumo,blessing_charamba
+PO-ZW-00092,Norton Stationery Supplies,20918.37,2025-09-18,Finance,chipo_gumbo,takudzwa_mutasa
+PO-ZW-00093,Chitungwiza Fleet Hire,31440.67,2025-07-06,Housing,michael_charamba,vimbai_mhlanga
+PO-ZW-00094,Mashonaland Infrastructure Contractors,28307.76,2024-04-05,Procurement,david_mufandaedza,munashe_dube
+PO-ZW-00095,Epworth Civil Supplies (Pvt) Ltd,4228.05,2024-03-10,Audit,chiedza_mapfumo,tapiwa_tshuma
+PO-ZW-00096,Midlands Medical Supplies,65385.76,2025-12-19,Treasury,tinashe_mukamuri,rutendo_gwatidzo
+PO-ZW-00097,Norton Bulk Procurement Agency,79685.13,2024-02-19,Audit,john_marufu,nyasha_charamba
+PO-ZW-00098,Chitungwiza Office Solutions,52587.39,2024-02-04,Revenue,thandeka_gwatidzo,tinashe_mazuru
+PO-ZW-00099,Eastview Plumbing & Hardware,68492.71,2024-08-01,Housing,tendai_nyathi,samuel_moyo
+PO-ZW-00100,Mbare Plumbing & Hardware,77448.31,2024-05-10,Revenue,nyasha_mangwende,tsitsi_sithole
+PO-ZW-00101,Westgate Consulting Group,27291.13,2024-09-01,Human Resources,paul_mavhima,paidamoyo_chidzonga
+PO-ZW-00102,Mbare Office Solutions,56614.81,2024-03-22,Public Works,mthokozisi_mazarura,tapiwa_tshuma
+PO-ZW-00103,Mbare General Merchants,52211.57,2024-06-18,Finance,mthokozisi_chikomba,patience_zvobgo
+PO-ZW-00104,Matabeleland Fleet Hire,63314.07,2025-12-29,Treasury,makanaka_chikwanha,jabulani_chiwenga
+PO-ZW-00105,Goromonzi Civil Supplies (Pvt) Ltd,18935.33,2025-11-01,Housing,chenai_mangwende,tsitsi_zulu
+PO-ZW-00106,Harare Bulk Procurement Agency,1801.17,2025-05-20,Health,thandeka_mawere,chipo_sithole
+PO-ZW-00107,Mashonaland Consulting Group,68605.91,2025-07-21,Education,tanaka_mudzviti,rumbidzai_mpofu
+PO-ZW-00108,Westgate General Merchants,21182.34,2025-07-24,ICT,samuel_gumbo,samuel_nyathi
+PO-ZW-00109,Mbare Catering Services,59114.69,2025-04-10,Payroll,farai_mudzviti,panashe_ndlovu
+PO-ZW-00110,Ruwa Road Maintenance Services,48891.41,2025-07-04,Revenue,netsai_marufu,tawananyasha_zvobgo

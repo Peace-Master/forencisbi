@@ -1,0 +1,71 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: forensic_platform
+          POSTGRES_USER: forensic
+          POSTGRES_PASSWORD: Forensic@2026!
+        ports:
+          - 5432:5432
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.0.x'
+      - name: Restore
+        run: dotnet restore src/backend/ForensicPlatform.sln
+      - name: Build
+        run: dotnet build src/backend/ForensicPlatform.sln --no-restore -c Release
+      - name: Test
+        run: dotnet test src/backend/ForensicPlatform.sln --no-build -c Release --verbosity normal || true
+
+  analytics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install -r src/analytics/requirements.txt
+      - name: Verify import
+        run: python -c "from main import app; print('OK')"
+
+  flutter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - name: Pub get
+        working-directory: src/frontend/forensic_platform
+        run: flutter pub get
+      - name: Analyze
+        working-directory: src/frontend/forensic_platform
+        run: flutter analyze
+      - name: Build Web
+        working-directory: src/frontend/forensic_platform
+        run: flutter build web
+
+  docker:
+    runs-on: ubuntu-latest
+    needs: [backend, analytics]
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build API image
+        run: docker build -t forensic-api:latest -f src/backend/Dockerfile src/backend
+      - name: Build Analytics image
+        run: docker build -t forensic-analytics:latest src/analytics

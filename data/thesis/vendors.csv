@@ -1,0 +1,16 @@
+VendorCode,Name,TaxNumber,IsBlacklisted,IsSuspended,IsRelatedParty,TotalSpend
+V-RUW-001,Ruwa Civil Supplies (Pvt) Ltd,1000123456,False,False,False,4850000
+V-RUW-002,Mashonaland Infrastructure Contractors,1000234567,False,False,False,3920000
+V-RUW-003,Eastview Trading Company,1000345678,False,False,True,2410000
+V-CTG-004,Chitungwiza Bulk Procurement Agency,1000456789,False,False,False,1780000
+V-NRT-005,Norton Road Maintenance Services,1000567890,False,False,False,980000
+V-GRZ-006,Goromonzi Rural Supplies,1000678901,False,False,False,620000
+V-SUS-101,Suspended Vendor - QuickBuild Ltd,1000789012,False,True,False,145000
+V-SUS-102,Suspended Vendor - Apex Consultancy,1000890123,False,True,False,118000
+V-SUS-103,Suspended Vendor - Delta Stationery,1000901234,False,True,False,96000
+V-SUS-104,Suspended Vendor - Prime Logistics,1001012345,False,True,False,88000
+V-SUS-105,Suspended Vendor - Urban Fleet Hire,1001123456,False,True,False,74000
+V-SUS-106,Suspended Vendor - Sunrise Catering,1001234567,False,True,False,52000
+V-SUS-107,Suspended Vendor - Metro Electricals,1001345678,False,True,False,41000
+V-REG-201,Harare General Merchants,1001456789,False,False,False,310000
+V-REG-202,Seke Water Services Cooperative,1001567890,False,False,False,275000

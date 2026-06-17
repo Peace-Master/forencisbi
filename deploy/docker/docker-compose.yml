@@ -1,0 +1,122 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: forensic_platform
+      POSTGRES_USER: forensic
+      POSTGRES_PASSWORD: Forensic@2026!
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U forensic -d forensic_platform"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+
+  rabbitmq:
+    image: rabbitmq:3-management-alpine
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    environment:
+      RABBITMQ_DEFAULT_USER: forensic
+      RABBITMQ_DEFAULT_PASS: Forensic@2026!
+
+  minio:
+    image: minio/minio:latest
+    command: server /data --console-address ":9001"
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    environment:
+      MINIO_ROOT_USER: forensic
+      MINIO_ROOT_PASSWORD: Forensic@2026!
+    volumes:
+      - minio_data:/data
+
+  analytics:
+    build:
+      context: ../../src/analytics
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+
+  jasper-reports:
+    build:
+      context: ../../src/reports/jasper-service
+      dockerfile: Dockerfile
+    ports:
+      - "9002:9002"
+
+  odbc-connector:
+    build:
+      context: ../../src/integrations/odbc-service
+      dockerfile: Dockerfile
+    ports:
+      - "9003:9003"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:9003/health"]
+      interval: 30s
+
+  api:
+    build:
+      context: ../../src/backend
+      dockerfile: Dockerfile
+    ports:
+      - "5000:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ConnectionStrings__DefaultConnection: "Host=postgres;Port=5432;Database=forensic_platform;Username=forensic;Password=Forensic@2026!"
+      ConnectionStrings__Redis: "redis:6379"
+      AnalyticsService__BaseUrl: "http://analytics:8000"
+      JasperReportService__BaseUrl: "http://jasper-reports:9002"
+      OdbcConnectorService__BaseUrl: "http://odbc-connector:9003"
+      Jwt__Secret: "ForensicPlatformSuperSecretKey2026MustBe32CharsMin!"
+      Jwt__Issuer: "ForensicPlatform"
+      Jwt__Audience: "ForensicPlatformClients"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      analytics:
+        condition: service_started
+      jasper-reports:
+        condition: service_started
+      odbc-connector:
+        condition: service_started
+
+  prometheus:
+    image: prom/prometheus:latest
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+
+  grafana:
+    image: grafana/grafana:latest
+    ports:
+      - "3000:3000"
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: Forensic@2026!
+    depends_on:
+      - prometheus
+
+volumes:
+  postgres_data:
+  minio_data:

@@ -1,0 +1,111 @@
+VendorCode,Name,TaxNumber,IsBlacklisted,IsSuspended,IsRelatedParty,TotalSpend
+V-ZW-0001,Ruwa Civil Supplies (Pvt) Ltd,1002998500,False,False,False,1220273.07
+V-ZW-0002,Ruwa Road Maintenance Services,1009586960,False,False,False,2318113.89
+V-ZW-0003,Mashonaland Infrastructure Contractors,1002721960,False,False,False,3111801.31
+V-ZW-0004,Eastview Trading Company,1008056747,False,False,True,2774300.83
+V-ZW-0005,Chitungwiza Bulk Procurement Agency,1009236009,False,False,False,2665936.96
+V-ZW-0006,Goromonzi Rural Supplies,1008400346,False,False,False,953779.17
+V-ZW-0007,Harare General Merchants,1002354318,False,False,False,520967.42
+V-ZW-0008,Bulawayo Electrical Contractors,1002645033,False,False,False,1656343.69
+V-ZW-0009,Mutare Medical Supplies,1009225646,False,False,False,2425952.96
+V-ZW-0010,Gweru Fleet Hire (Pvt) Ltd,1004526984,False,False,False,1480678.3
+V-ZW-0011,Suspended Vendor - QuickBuild Ltd,1006832730,False,True,False,83593.86
+V-ZW-0012,Suspended Vendor - Apex Consultancy,1006983360,False,True,False,71359.51
+V-ZW-0013,Suspended Vendor - Delta Stationery,1009616569,False,True,False,59640.22
+V-ZW-0014,Suspended Vendor - Prime Logistics,1006710873,False,True,False,21276.55
+V-ZW-0015,Suspended Vendor - Urban Fleet Hire,1005900991,False,True,False,35132.14
+V-ZW-0016,Suspended Vendor - Sunrise Catering,1003363714,False,True,False,76353.24
+V-ZW-0017,Avondale Fleet Hire,1001415056,False,False,False,2121768.76
+V-ZW-0018,Midlands Stationery Supplies,1008735513,False,False,False,1064210.48
+V-ZW-0019,Masvingo Medical Supplies,1009362688,False,False,False,2170054.83
+V-ZW-0020,Eastview IT Solutions,1009238128,False,False,False,1004398.82
+V-ZW-0021,Mbare Plumbing & Hardware,1008045862,False,False,False,1416540.32
+V-ZW-0022,Highfield IT Solutions,1009690383,False,False,False,2015855.26
+V-ZW-0023,Avondale Electrical Contractors,1003164241,False,False,False,2048058.52
+V-ZW-0024,Mbare Bulk Procurement Agency,1008204296,False,False,False,1183050.2
+V-ZW-0025,Highfield Electrical Contractors,1003047042,False,False,False,1572276.21
+V-ZW-0026,Westgate Catering Services,1005211189,False,False,False,1406093.19
+V-ZW-0027,Matabeleland Medical Supplies,1009420478,False,False,False,1750334.04
+V-ZW-0028,Masvingo Building Materials,1004397912,False,False,True,746519.75
+V-ZW-0029,Mashonaland Civil Supplies (Pvt) Ltd,1001555481,False,False,False,387361.72
+V-ZW-0030,Greendale Security Services,1009772618,False,False,False,2318489.9
+V-ZW-0031,Midlands Office Solutions,1005363930,False,False,False,1736230.11
+V-ZW-0032,Westgate IT Solutions,1009340912,False,False,False,2022778.8
+V-ZW-0033,Borrowdale Trading Company,1005866552,False,False,False,801892.91
+V-ZW-0034,Norton Security Services,1009643174,False,False,False,658195.42
+V-ZW-0035,Goromonzi Building Materials,1009038740,False,False,False,2351242.39
+V-ZW-0036,Mashonaland Catering Services,1007209730,False,False,False,255206.42
+V-ZW-0037,Eastview Road Maintenance Services,1008539593,False,False,False,2292454.53
+V-ZW-0038,Chitungwiza Civil Supplies (Pvt) Ltd,1008570388,False,False,False,1457890.38
+V-ZW-0039,Chitungwiza Office Solutions,1005158025,False,False,False,315234.99
+V-ZW-0040,Harare Medical Supplies,1005505293,False,False,False,1676165.67
+V-ZW-0041,Midlands Road Maintenance Services,1001086085,False,False,False,793905.19
+V-ZW-0042,Avondale Catering Services,1003262652,False,False,True,1371321.97
+V-ZW-0043,Highfield Road Maintenance Services,1009467819,False,False,False,737340.17
+V-ZW-0044,Eastview General Merchants,1003270731,False,False,False,1961843.33
+V-ZW-0045,Mbare Building Materials,1007549947,False,False,False,2022867.56
+V-ZW-0046,Mbare Office Solutions,1007308337,False,False,False,50117.71
+V-ZW-0047,Norton Agricultural Inputs,1002232006,False,False,False,142667.8
+V-ZW-0048,Mbare Catering Services,1006498901,False,False,False,1711744.27
+V-ZW-0049,Westgate Consulting Group,1003036298,False,False,False,1251460.65
+V-ZW-0050,Westgate General Merchants,1003581855,False,False,False,1484285.65
+V-ZW-0051,Seke Building Materials,1006644171,False,False,False,1155160.88
+V-ZW-0052,Epworth Infrastructure Contractors,1007696744,False,False,False,99869.43
+V-ZW-0053,Goromonzi Trading Company,1001808451,False,False,False,1137774.83
+V-ZW-0054,Seke Catering Services,1001343426,False,False,False,335912.35
+V-ZW-0055,Mbare Road Maintenance Services,1003690909,False,False,True,1658138.95
+V-ZW-0056,Goromonzi Agricultural Inputs,1005576940,False,False,False,1072005.38
+V-ZW-0057,Eastview Infrastructure Contractors,1007428783,False,False,False,772699.51
+V-ZW-0058,Midlands General Merchants,1005419851,False,False,False,1167829.41
+V-ZW-0059,Eastview Fleet Hire,1008846710,False,False,False,454751.27
+V-ZW-0060,Westgate Bulk Procurement Agency,1009845818,False,False,False,1994557.14
+V-ZW-0061,Mashonaland Bulk Procurement Agency,1004595877,False,False,False,589867.01
+V-ZW-0062,Chitungwiza Security Services,1006543899,False,False,False,1028886.12
+V-ZW-0063,Goromonzi Civil Supplies (Pvt) Ltd,1006904743,False,False,False,2118652.62
+V-ZW-0064,Midlands Medical Supplies,1004632979,False,False,False,287588.35
+V-ZW-0065,Mashonaland Medical Supplies,1004597623,False,False,False,1431040.02
+V-ZW-0066,Avondale Plumbing & Hardware,1003224963,False,False,False,267117.51
+V-ZW-0067,Norton Trading Company,1006976939,False,False,False,1810060.41
+V-ZW-0068,Goromonzi Bulk Procurement Agency,1009499785,False,False,False,794174.0
+V-ZW-0069,Avondale Infrastructure Contractors,1005882776,False,False,False,2330567.52
+V-ZW-0070,Goromonzi Plumbing & Hardware,1005297049,False,False,False,171254.51
+V-ZW-0071,Eastview Plumbing & Hardware,1007954630,False,False,False,2414100.4
+V-ZW-0072,Harare Bulk Procurement Agency,1004946427,False,False,False,72099.6
+V-ZW-0073,Norton Bulk Procurement Agency,1006877173,False,False,False,797711.47
+V-ZW-0074,Westgate Trading Company,1007781192,False,False,False,800418.37
+V-ZW-0075,Seke Security Services,1008149173,False,False,False,2448093.61
+V-ZW-0076,Norton Stationery Supplies,1009409777,False,False,False,1708288.19
+V-ZW-0077,Mashonaland Agricultural Inputs,1005896957,False,False,False,2368453.1
+V-ZW-0078,Midlands Trading Company,1008327304,False,False,False,2197867.32
+V-ZW-0079,Matabeleland Consulting Group,1005857938,False,False,False,1821909.71
+V-ZW-0080,Norton Fleet Hire,1007990000,False,False,False,807423.07
+V-ZW-0081,Ruwa Medical Supplies,1006745925,False,False,False,505659.01
+V-ZW-0082,Marondera IT Solutions,1006939816,False,False,False,1498427.27
+V-ZW-0083,Matabeleland Civil Supplies (Pvt) Ltd,1008126459,False,False,False,1451645.98
+V-ZW-0084,Midlands Building Materials,1007444227,False,False,False,952297.68
+V-ZW-0085,Eastview Electrical Contractors,1003100642,False,False,False,470915.78
+V-ZW-0086,Borrowdale Agricultural Inputs,1005277759,False,False,False,1969713.39
+V-ZW-0087,Epworth Civil Supplies (Pvt) Ltd,1001278431,False,False,False,702926.44
+V-ZW-0088,Highfield Building Materials,1005426099,False,False,False,2396820.18
+V-ZW-0089,Marondera Infrastructure Contractors,1004008192,False,False,False,1389160.55
+V-ZW-0090,Manicaland IT Solutions,1006326731,False,False,False,154795.51
+V-ZW-0091,Ruwa Electrical Contractors,1008894436,False,False,False,159867.84
+V-ZW-0092,Epworth IT Solutions,1003530789,False,False,False,2319165.6
+V-ZW-0093,Masvingo Stationery Supplies,1004900916,False,False,False,1410551.74
+V-ZW-0094,Mashonaland Consulting Group,1004371874,False,False,False,946195.41
+V-ZW-0095,Westgate Security Services,1008953451,False,False,False,2244100.35
+V-ZW-0096,Seke General Merchants,1007887688,False,False,False,397142.4
+V-ZW-0097,Ruwa Stationery Supplies,1009778303,False,False,False,1760336.25
+V-ZW-0098,Chitungwiza Fleet Hire,1007254443,False,False,False,1373610.45
+V-ZW-0099,Mashonaland Road Maintenance Services,1002690330,False,False,False,2497046.09
+V-ZW-0100,Seke Fleet Hire,1001748986,False,False,False,2389523.69
+V-ZW-0101,Mbare General Merchants,1009535601,False,False,False,275729.83
+V-ZW-0102,Marondera Agricultural Inputs,1006597046,False,False,False,1375513.55
+V-ZW-0103,Matabeleland Trading Company,1004183925,False,False,False,418093.48
+V-ZW-0104,Matabeleland Fleet Hire,1005791217,False,False,False,902699.95
+V-ZW-0105,Masvingo Office Solutions,1001158525,False,False,False,2120562.99
+V-ZW-0106,Goromonzi IT Solutions,1001495142,False,False,False,461363.42
+V-ZW-0107,Borrowdale Road Maintenance Services,1003750423,False,False,False,85618.91
+V-ZW-0108,Norton IT Solutions,1001033431,False,False,False,2107153.9
+V-ZW-0109,Chitungwiza Stationery Supplies,1006077604,False,False,False,552235.5
+V-ZW-0110,Marondera Electrical Contractors,1003122728,True,False,False,279078.65

@@ -1,0 +1,2 @@
+PaymentNumber,InvoiceNumber,Amount,PaymentDate,VendorName,Department,InitiatedBy,ApprovedBy,Description
+PAY-EXAMPLE-001,INV-1001,15000.00,2025-06-01,Norton Supplies Ltd,Procurement,clerk1,manager1,Office consumables

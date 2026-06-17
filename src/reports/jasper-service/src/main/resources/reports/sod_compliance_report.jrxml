@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports"
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd"
+              name="tabular_report" pageWidth="842" pageHeight="595" orientation="Landscape"
+              columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20">
+    <parameter name="REPORT_TITLE" class="java.lang.String"/>
+    <parameter name="TENANT_NAME" class="java.lang.String"/>
+    <parameter name="GENERATED_AT" class="java.util.Date"/>
+    <parameter name="COL1_HEADER" class="java.lang.String"/>
+    <parameter name="COL2_HEADER" class="java.lang.String"/>
+    <parameter name="COL3_HEADER" class="java.lang.String"/>
+    <parameter name="COL4_HEADER" class="java.lang.String"/>
+    <parameter name="COL5_HEADER" class="java.lang.String"/>
+    <field name="col1" class="java.lang.String"/>
+    <field name="col2" class="java.lang.String"/>
+    <field name="col3" class="java.lang.String"/>
+    <field name="col4" class="java.lang.String"/>
+    <field name="col5" class="java.lang.String"/>
+    <title>
+        <band height="70">
+            <textField>
+                <reportElement x="0" y="0" width="802" height="30"/>
+                <textElement textAlignment="Center">
+                    <font size="18" isBold="true"/>
+                </textElement>
+                <textFieldExpression><![CDATA[$P{REPORT_TITLE}]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement x="0" y="35" width="400" height="20"/>
+                <textFieldExpression><![CDATA["Tenant: " + ($P{TENANT_NAME} != null ? $P{TENANT_NAME} : "N/A")]]></textFieldExpression>
+            </textField>
+            <textField pattern="yyyy-MM-dd HH:mm">
+                <reportElement x="500" y="35" width="302" height="20"/>
+                <textElement textAlignment="Right"/>
+                <textFieldExpression><![CDATA["Generated: " + $P{GENERATED_AT}]]></textFieldExpression>
+            </textField>
+        </band>
+    </title>
+    <columnHeader>
+        <band height="25">
+            <textField>
+                <reportElement x="0" y="0" width="160" height="25" mode="Opaque" backcolor="#1565C0"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"><font isBold="true" color="#FFFFFF"/></textElement>
+                <textFieldExpression><![CDATA[$P{COL1_HEADER} != null ? $P{COL1_HEADER} : "Column 1"]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement x="160" y="0" width="160" height="25" mode="Opaque" backcolor="#1565C0"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"><font isBold="true" color="#FFFFFF"/></textElement>
+                <textFieldExpression><![CDATA[$P{COL2_HEADER} != null ? $P{COL2_HEADER} : "Column 2"]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement x="320" y="0" width="160" height="25" mode="Opaque" backcolor="#1565C0"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"><font isBold="true" color="#FFFFFF"/></textElement>
+                <textFieldExpression><![CDATA[$P{COL3_HEADER} != null ? $P{COL3_HEADER} : "Column 3"]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement x="480" y="0" width="160" height="25" mode="Opaque" backcolor="#1565C0"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"><font isBold="true" color="#FFFFFF"/></textElement>
+                <textFieldExpression><![CDATA[$P{COL4_HEADER} != null ? $P{COL4_HEADER} : "Column 4"]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement x="640" y="0" width="162" height="25" mode="Opaque" backcolor="#1565C0"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"><font isBold="true" color="#FFFFFF"/></textElement>
+                <textFieldExpression><![CDATA[$P{COL5_HEADER} != null ? $P{COL5_HEADER} : "Column 5"]]></textFieldExpression>
+            </textField>
+        </band>
+    </columnHeader>
+    <detail>
+        <band height="20">
+            <textField isStretchWithOverflow="true">
+                <reportElement x="0" y="0" width="160" height="20"/>
+                <textFieldExpression><![CDATA[$F{col1}]]></textFieldExpression>
+            </textField>
+            <textField isStretchWithOverflow="true">
+                <reportElement x="160" y="0" width="160" height="20"/>
+                <textFieldExpression><![CDATA[$F{col2}]]></textFieldExpression>
+            </textField>
+            <textField isStretchWithOverflow="true">
+                <reportElement x="320" y="0" width="160" height="20"/>
+                <textFieldExpression><![CDATA[$F{col3}]]></textFieldExpression>
+            </textField>
+            <textField isStretchWithOverflow="true">
+                <reportElement x="480" y="0" width="160" height="20"/>
+                <textFieldExpression><![CDATA[$F{col4}]]></textFieldExpression>
+            </textField>
+            <textField isStretchWithOverflow="true">
+                <reportElement x="640" y="0" width="162" height="20"/>
+                <textFieldExpression><![CDATA[$F{col5}]]></textFieldExpression>
+            </textField>
+        </band>
+    </detail>
+    <pageFooter>
+        <band height="20">
+            <textField>
+                <reportElement x="650" y="0" width="152" height="20"/>
+                <textElement textAlignment="Right"/>
+                <textFieldExpression><![CDATA["Page " + $V{PAGE_NUMBER}]]></textFieldExpression>
+            </textField>
+        </band>
+    </pageFooter>
+</jasperReport>
